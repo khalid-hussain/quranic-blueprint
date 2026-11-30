@@ -32,12 +32,12 @@ necessary to fulfill family obligations and to spend in the path of Allāh.
 The Prophet \hon{\PBUH}{\BODY} said, "After the obligatory duties, seeking
 lawful sustenance is an obligation."[-@@mu3jam_kabir, vol. 8, p. 2514, #9993]
 
-The Companions all worked: Abū Bakr, ʿUmar, and ʿUthmān engaged in trade; Salmān
-\hon{\PBUH}{\BODY} wove mats;[-@@usdghabah, p. 502] one Companion worked with a
-pickax until his hands became blackened. When the Prophet \hon{\PBUH}{\BODY}
-saw his hands, he asked about them. The Companion replied that he labored to
-provide for his family. The Prophet \hon{\PBUH}{\BODY} kissed his
-hands.[-@@usdghabah, p. 458, #1968]
+The Companions all worked: Abū Bakr, ʿUmar, and ʿUthmān \hon{\P_THM}{\BODY}
+engaged in trade; Salmān \hon{\P_HIM}{\BODY} wove mats;[-@@usdghabah, p. 502]
+one Companion worked with a pickax until his hands became blackened. When the
+Prophet \hon{\PBUH}{\BODY} saw his hands, he asked about them. The Companion
+replied that he labored to provide for his family. The Prophet
+\hon{\PBUH}{\BODY} kissed his hands.[-@@usdghabah, p. 458, #1968]
 
 Begging is not permissible for a wealthy or able-bodied person. The Prophet
 \hon{\PBUH}{\BODY} said, "No one has ever eaten better food than that which he
@@ -88,7 +88,8 @@ within it was being punished because he did not protect himself from drops of
 urine (i.e. neglected cleanliness after relieving himself).
 
 ʿUthmān \hon{\P_HIM}{\BODY} was so particular about cleanliness that after
-accepting Islam, he would generally perform _ghusl_ (ritual bathing) once daily.
+accepting Islam, he would generally perform _ghusl_ (ritual bathing) once
+daily.[-@@ahmad, vol. 1, pp. 520--1, #484]
 
 ### 1. Washing Hands After Sleep {.unnumbered}
 
@@ -274,8 +275,8 @@ Speech should be concise. The Prophet \hon{\PBUH}{\BODY} said, "I have been
 commanded to be concise in speech, for brevity is better."[-@@abudawud, vol. 7,
 pp. 439--40, #4922]
 
-When women speak to non-_maḥram_ men, their tone should not be soft or alluring.
-(Sūrat al-Aḥzāb, Q33:32)
+When women speak to non-_maḥram_ men, their tone should not be soft or alluring
+(Sūrat al-Aḥzāb, Q33:32).
 
 Speech should be low and calm; shouting without need is foolishness. Allāh Says,
 
@@ -337,7 +338,7 @@ Allāh Says,
 
 \AYAH_START
 O believers, when you are told to make space in gatherings, then make space;
-Allāh will make space for you. And when you are told to rise, then rise.
+Allāh will make space for you. And when you are told to rise, then rise...
 (Sūrat al-Mujādilah, Q58:11)
 \AYAH_END
 
@@ -459,7 +460,7 @@ The Messenger of Allāh \hon{\PBUH}{\BODY} said, “He is not one of us who slap
 his cheeks, tears his clothes, or cries in the manner of the Days of
 Ignorance.”[-@@bukhari, vol. 1, p. 647, #1297]
 
-The Prophet \hon{\PBUH}{\BODY} loved Jaʿfar \hon{\P_HIM}{\BODY} deeply. When
+The Prophet \hon{\PBUH}{\BODY} loved Jaʿfar ibn Abī Ṭālib \hon{\P_HIM}{\BODY} deeply. When
 news of his martyrdom reached him, the women of his household began wailing. The
 Prophet \hon{\PBUH}{\BODY} sent word forbidding them, but they did not stop. He
 warned them again, and when they persisted, he said, "Throw dust into their

@@ -256,7 +256,7 @@ which He Does not Like. These people are called Messengers and Prophets, and
 through them, the commands that Allāh Gives to His servants are called religion
 or _sharīʿah_. These Messengers are the true and obedient servants of Allāh.
 They give commands for good deeds and prevent people from evil. Only through
-them does the message of Allāh reach the world. Many Messengers of Allāh came
+them does the Message of Allāh reach the world. Many Messengers of Allāh came
 into the world. Believing in all of them and recognizing them as Messengers is
 necessary for a Muslim.
 
@@ -288,7 +288,7 @@ Allāh has mentioned 25 Prophets by name in the Quran. They are:
 24. ʿĪsá \hon{\S_HIM}{\BODY}
 25. Muḥammad \hon{\PBUH}{\BODY}
 
-Our Messenger, Muḥammad \hon{\PBUH}{\BODY} came after all the Messengers. He is
+Our Messenger, Muḥammad \hon{\PBUH}{\BODY} came after all the other Messengers. He is
 the final Prophet. After him, no other Prophet will be sent. As Muslims, we
 respect all the Messengers, and we regard Prophet Muḥammad \hon{\PBUH}{\BODY}
 as the greatest elder and the final Prophet.
@@ -347,7 +347,7 @@ O believers! Have faith in Allāh, His Messenger, the Book He has revealed to
 His Messenger, and the Scriptures He revealed before. (Sūrat al-Nisāʾ, Q4:136)
 \AYAH_END
 
-Allāh gave books to His messengers for the instruction of His servants. In those
+Allāh gave books to His Messengers for the instruction of His servants. In those
 books, Allāh Wrote commands and matters of benefit. As Muslims, we firmly
 believe in all the Books of Allāh. The names of some of the heavenly books are
 as follows:
@@ -418,10 +418,10 @@ Q5:48)
 
 
 Imam Qatādah \hon{\M_HIM}{\BODY} explained this _āyah_ and said, “[It means] a
-law and a way. The different laws and prescribed ways vary: the Torah has its
-own law, the Gospel has its own law, and the Quran has its own law. In each,
-Allāh permits whatever He wills and prohibits whatever He wills, as a test, so
-that He may establish those who obey Him from those who disobey Him. But the
+law and a way. The different laws and prescribed ways vary: the Tawrāh has its
+own law, the Injīl has its own law, and the Quran has its own law. In each,
+Allāh Permits whatever He Wills and Prohibits whatever He Wills, as a test, so
+that He may Establish those who obey Him from those who disobey Him. But the
 one religion that is accepted to the exclusion of all others is the affirmation
 of Allāh's oneness (Tawḥīd) and sincere devotion to Him (_ikhlāṣ_)---the very
 message brought by the messengers.”[@@tafsir_tabari, vol. 8, p. 494]
@@ -437,7 +437,7 @@ Allāh Says,
 \AYAH_START
 This is the Book! There is no doubt about it, a guide for those mindful (of
 Allāh), who believe in the unseen, establish prayer, and donate from what We
-have provided for them, and who believe in what has been revealed to you (O
+have Provided for them, and who believe in what has been revealed to you (O
 Prophet) and what was revealed before you, and have sure faith in the Hereafter.
 (Sūrat al-Baqarah, Q2:2--4)
 \AYAH_END
@@ -454,10 +454,10 @@ believes in His Angels, and believes that one day this world will come to an end
 and every person will receive recompense from Allāh for their good or bad deeds.
 
 A man came to the Prophet \hon{\PBUH}{\BODY} and said, "O Messenger of Allāh,
-inform me about _īmān_ (faith)." He \hon{\PBUH}{\BODY} said, "That you believe in
-Allāh, His Angels, His Books, His Messengers, the Last Day, and that you believe
-in Divine Decree (_qadar_), its good and its evil."[-@@muslim, vol. 1, pp.
-351--3, #1]
+inform me about _īmān_ (faith)." He \hon{\PBUH}{\BODY} said, "[It is] that you
+believe in Allāh, His Angels, His Books, His Messengers, the Last Day, and that
+you believe in Divine Decree (_qadar_), its good and its evil."[-@@muslim, vol.
+1, pp. 351--3, #1]
 
 ## Oneness of Allāh (Tawḥīd)
 
@@ -505,7 +505,7 @@ Abū al-Dardāʾ \hon{\P_HIM}{\BODY} reported,
 > created you."[-@@bukhari, vol. 6, pp. 294--5, #4742]
 
 Because of certain things, people fall into _shirk_, and Islam has prevented this.
-Some necessary points regarding this are highlighted here.
+Some necessary points regarding this are highlighted in this section.
 
 
 ### Shirk in Excessive Reverence
@@ -523,8 +523,8 @@ Anas ibn Mālik \hon{\P_HIM}{\BODY} reported,
 
 > A man came and said, "O Muḥammad, O the best among us, O son of the best among
 > us, O our master, O son of our master." The Messenger of Allāh
-> \hon{\PBUH}{\BODY} said, "Speak according to your words, and do not let
-> Shayṭān lead you astray. I am Muḥammad, the servant of Allāh and His
+> \hon{\PBUH}{\BODY} said, "Say what you normally say, and do not let Shayṭān
+> lead you to exaggeration. I am Muḥammad, the servant of Allāh and His
 > Messenger. I do not like that you raise me above the rank that Allāh has given
 > me."[-@@ahmad, vol. 21, pp. 216--7, #13596]
 
@@ -556,7 +556,7 @@ Abū Hurayrah \hon{\P_HIM}{\BODY} reported,
 
 ### Shirk at Graves
 
-Some people congregate yearly at graves, travel from far away, make vows, gift
+Some people congregate yearly at graves, travel from far away, make vows, present
 offerings, and believe that their wishes will be fulfilled. Jundub
 \hon{\P_HIM}{\BODY} reported,
 
@@ -588,8 +588,8 @@ graves, or for any god or goddess, is not correct.
 
 Qays ibn Saʿd \hon{\P_HIM}{\BODY} reported,
 
-> I came to al-Ḥīrah and saw them prostrating to one of their _marzubāns_ (a
-> governor). I said, “The Messenger of Allāh has more right to have people
+> I came to al-Ḥīrah and saw them prostrating to one of their _marzubāns_ (i.e.
+> governors). I said, “The Messenger of Allāh has more right to have people
 > prostrate to him.” So I went to the Prophet \hon{\PBUH}{\BODY} and said, “I
 > came to al-Ḥīrah and saw them prostrating to one of their _marzubāns_. You, O
 > Messenger of Allāh, have more right to have us prostrate to you.”
@@ -665,7 +665,7 @@ besides Allāh back to pure Tawḥīd.
 
 Imam Ibn Isḥāq \hon{\M_HIM}{\BODY} mentions that when the descendants of Prophet
 Ismāʿīl \hon{\S_HIM}{\BODY} eventually dispersed from Makkah, each group took
-with them a stone from the sacred precincts as a keepsake of the Kaʿbah. They
+with them a stone from the sacred precinct as a keepsake of the Kaʿbah. They
 would place these stones at suitable locations in their new settlements, perform
 _ṭawāf_ around them just as they had performed _ṭawāf_ around the Kaʿbah, and
 show them reverence. Over time, the following generations began to worship not
@@ -676,7 +676,7 @@ Abū Rajāʾ al-ʿUṭāridī \hon{\P_HIM}{\BODY} narrated, "We used to worship 
 When we found a better stone than the one we had, we would discard the first and
 take the latter. If we could not find a stone, we would gather some earth, then
 bring a sheep and milk it over the earth, and then perform _ṭawāf_ around
-it."[-@@bukhari, vol. 3, p. 684, #4376-7]
+it."[-@@bukhari, vol. 3, p. 684, #4376--7]
 
 As a result, idolatry spread throughout society until every tribe had an idol
 that it worshipped. Not only tribes, but at times even individual families
@@ -726,7 +726,7 @@ So do not fear people; rather, fear Me. (Sūrat al-Māʾidah, Q5:44)
 \AYAH_END
 
 A person shows regard and caution toward one whom he believes has the power to
-bring benefit or harm. Our firm belief is that without the Command of Allāh, no
+bring about benefit or harm. Our firm belief is that without the Command of Allāh, no
 power in the world can cause us any harm or grant us any benefit. When this is
 our conviction, then why should we fear anyone other than Allāh?
 
@@ -827,12 +827,12 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-O you who believe, become helpers of Allāh. (Sūrat al-Ṣaff, Q61:14)
+O you who believe, become helpers of Allāh... (Sūrat al-Ṣaff, Q61:14)
 \AYAH_END
 
 
 In this _āyah_, it is said, "Become helpers of Allāh." Allāh is not in need of
-anyone's help, nor is He dependent upon us. Rather, the meaning is that just as
+anyone's help, nor is He dependent on us. Rather, the meaning is that just as
 Allāh has helped us in every matter of ours, in the same way, you should help
 the religion of Allāh and the servants of Allāh.
 
@@ -842,10 +842,9 @@ that we ourselves act upon it. After that, those over whom we have influence
 should be guided onto the straight path of the religion.
 
 Wherever you see the cause of religion weakening in any way, devote your wealth,
-your efforts, and even your lives to strengthening it.
-
-One should serve the religion of Allāh with everything: one's life, wealth, pen,
-tongue, intellect, and every ability one possesses.
+your efforts, and even your lives to strengthening it. One should serve the
+religion of Allāh with everything: one's life, wealth, pen, tongue, intellect,
+and every ability one possesses.
 
 
 ## Tawbah and Istighfār (Repentance and Seeking Forgiveness)
@@ -876,9 +875,9 @@ repents."[-@@sha2n_dua, p. 90] The meaning of _tawbah_ is that a person admits
 his sin before Allāh, expresses remorse over it, and makes a firm resolve not to
 commit it again deliberately. If the right of another person is involved, he
 should make restitution for the injustice. For example, if one has falsely
-accused someone or possesses another person's unlawfully acquired wealth, then
-that wealth must be returned, and forgiveness must be sought from the one who
-was wronged. Without fulfilling these conditions, repentance is not complete.
+accused someone or taken wealth unlawfully from another person, then that wealth
+must be returned, and forgiveness must be sought from the one who was wronged.
+Without fulfilling these conditions, repentance is not complete.
 
 Despite being the Messenger of Allāh, the Prophet \hon{\PBUH}{\BODY} used to
 repent and seek forgiveness seventy times a day.[-@@bukhari, vol. 5, p. 370,
@@ -910,7 +909,7 @@ wholehearted repentance, it burns away the sins committed before it and restores
 to him the reward of his good deeds."[-@@wabilsayyib, p. 24]
 
 Therefore, one should constantly seek forgiveness from Allāh. He will surely
-forgive our sins.
+Forgive our sins.
 
 
 ## Duʿāʾ (Supplication)
@@ -935,7 +934,7 @@ al-Aʿrāf, Q7:205)
 \AYAH_START
 And when My servants ask you concerning Me---indeed, I am near. I Respond to the
 supplication of the supplicant when he calls upon Me. So let them respond to Me
-and believe in Me, so that they may be rightly guided. (Sūrat al-Baqarah,
+and believe in Me, so that they may be rightly-guided. (Sūrat al-Baqarah,
 Q2:186)
 \AYAH_END
 
@@ -1002,7 +1001,7 @@ call to prayer, and the supplication made at the time when rain is
 falling."[-@@abudawud, vol. 4, pp. 396--7, #3686]
 
 [During The Last Third of the Night]{.smallcaps}: The Messenger of Allāh
-\hon{\PBUH}{\BODY} said, "Our Lord, Blessed and Exalted, descends every night to
+\hon{\PBUH}{\BODY} said, "Our Lord, Blessed and Exalted be He, descends every night to
 the lowest heaven when the last third of the night remains and says, 'Who is
 calling upon Me so that I may answer him? Who is asking Me so that I may give
 him? Who is seeking My forgiveness so that I may forgive him?'"[-@@bukhari,
@@ -1147,7 +1146,7 @@ destitution and the affectation of destitution, detests the persistent beggar,
 and loves the modest, chaste person who refrains from asking
 others.”[-@@shu3abeman, vol. 8, p. 264, #5791]
 
-Gratitude for blessings is a cause of them being increased. Allāh Says,
+Gratitude for blessings is a cause for them being increased. Allāh Says,
 
 \AYAH_AR_START
 وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ ٧
@@ -1243,7 +1242,7 @@ to their commands over all others and follows them above all else.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "He has tasted the flavor of
 faith who is pleased with Allāh as his Lord, with Islam as his religion, and
-with Muhammad \hon{\PBUH}{\BODY} as his Messenger."[-@@muslim, vol. 1, pp.
+with Muḥammad \hon{\PBUH}{\BODY} as his Messenger."[-@@muslim, vol. 1, pp.
 390--1, #26]
 
 ʿAbdullāh ibn Hishām \hon{\P_HIM}{\BODY} said,
@@ -1258,7 +1257,7 @@ with Muhammad \hon{\PBUH}{\BODY} as his Messenger."[-@@muslim, vol. 1, pp.
 
 During a gathering in Masjid Nabawī, Imam Mālik ibn Anas \hon{\M_HIM}{\BODY}
 said, while pointing to the grave of the Prophet \hon{\PBUH}{\BODY},
-"Everyone's statement may be accepted or rejected, except the companion of this
+"Everyone's statement may be accepted or rejected, except the occupant of this
 grave."[@@siyarelam, vol. 8, p. 93]
 
 ## Obedience to Authority
@@ -1341,7 +1340,7 @@ and responsible for them; a man is a shepherd over his household and responsible
 for them; a woman is a shepherdess over her husband's house and children and is
 responsible for them; and a slave is a shepherd over his master's wealth and
 responsible for it. Lo! All of you are shepherds and all of you are responsible
-for their flocks.”[-@@bukhari, vol. 2, p. 482, #2554]
+for your flocks.”[-@@bukhari, vol. 2, p. 482, #2554]
 
 <!-- The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Each of you is a shepherd, and
 each of you is responsible for his flock. The leader over the people is a
@@ -1373,7 +1372,7 @@ you to do, do it; and whatever he forbids you from, refrain from it.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, “The truest words are the Book
 of Allāh, the finest guidance is the guidance of Muhammad, the worst of matters
-are those newly introduced, every newly introduced matter is an innovation,
+are those newly introduced. Every newly introduced matter is an innovation,
 every innovation is misguidance, and every misguidance leads to the
 Fire.”[@@nasaiis, vol. 3, p. 343, #1594]
 
@@ -1398,7 +1397,7 @@ of Resurrection."[@@darimi, p. 123, #106]
 
 > The Messenger of Allāh \hon{\PBUH}{\BODY} drew a line with his hand and said,
 > "This is the path of Allāh." Then he drew lines to its right and left and
-> said, "These are paths, and on every one of them there is a Shayṭān calling to
+> said, "These are paths, and on every one of them there is a devil calling to
 > it."[-@@ahmad, vol. 7, pp. 207--8, #4142]
 
 The meaning of this is that the path of the Messenger is straight and free from
@@ -1425,7 +1424,7 @@ will enter Paradise, and whoever disobeys me has refused."[-@@bukhari, vol. 6,
 p. 298, #7280]
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Whoever introduces a good
-Sunnah in Islam will have its reward and the reward of those who act upon it
+_sunnah_ in Islam will have its reward and the reward of those who act upon it
 after him, without any reduction in their rewards. And whoever introduces an
 evil innovation in Islam will bear its sin and the sin of those who act upon it
 after him, without any reduction in their sins."[-@@muslim, vol. 3, pp. 204--5,
@@ -1440,9 +1439,9 @@ were gone.'"[-@@bukhari, vol. 5, p. 478, #6582]
 Imam Ibn Kathīr \hon{\M_HIM}{\BODY} states, "As for the position of Ahl
 al-Sunnah wa al-Jamāʿah, they say regarding every action or statement that is
 not established from the Companions that it is an innovation. For if there had
-been any good in it, they would have preceded us in it, since they did not leave
-off any good characteristic except that they hastened to perform
-it."[-@@tafsir_ibnkathir, vol. 6, p. 622]
+been any good in it, they would have preceded us in it, for they hastened to
+embrace every good quality, leaving none unpursued."[-@@tafsir_ibnkathir, vol.
+6, p. 622]
 
 The teacher of Imam Abū Dāwūd and Imam al-Nasāʾī, Imam Muḥammad ibn ʿAbd
 al-Raḥmān al-Adramī \hon{\M_HIM}{\BODY}, articulated a profound principle
@@ -1598,7 +1597,7 @@ Allāh, so Allāh revealed this _āyah_ to test them:
 \AYAH_START
 Say, (O Prophet), "If you (sincerely) love Allāh, then follow me; Allāh will
 Love you and Forgive your sins. For Allāh is All-Forgiving, Most Merciful."
-(Sūrat Āl ʿImrān, Q3:31)
+(Sūrat Āl ʿImrān, Q3:31)[-@@tafsir_ibnkathir, vol. 2, p. 336]
 \AYAH_END
 
 This means that following the Messenger \hon{\PBUH}{\BODY} is the criterion.
@@ -1624,7 +1623,7 @@ sufficient for you.”[-@@fathrabbani, p. 45]
 Khwājah Muḥammad Maʿṣūm \hon{\M_HIM}{\BODY} said, "Anyone whose actions do not
 conform to the Sunnah and who is not bound by the Sharīʿah, staying away from
 him is obligatory. All salvation lies in following Muḥammad
-\hon{\PBUH}{\BODY}."[^maktubat]
+\hon{\PBUH}{\BODY}." [^maktubat]
 
 [^maktubat]: _Maktūbāt-i Maʿṣūmiyyah_; we couldn't find the exact reference.
 
@@ -1653,8 +1652,8 @@ Keeping the company of pious people is itself an act of righteousness and a
 source of reward.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "A man set out to visit a
-brother of his in another town. Allāh appointed an Angel on his path. When he
-came to him, the Angel said, 'Where are you going?' He replied, 'I am going to
+brother of his in another town. Allāh appointed an angel on his path. When he
+came to him, the angel said, 'Where are you going?' He replied, 'I am going to
 visit a brother of mine in this town.' He said, 'Do you have any favor with him
 that you are seeking to maintain?' He replied, 'No, except that I love him for
 the sake of Allāh.' He said, 'I am a messenger from Allāh to you, informing you
@@ -1668,7 +1667,7 @@ among you are those who, when seen, remind people of Allāh, Mighty and
 Majestic.”[-@@majah14, vol. 4, pp. 47--8, #4152]
 
 ʿUmar \hon{\P_HIM}{\BODY} lived at some distance from Madīnah and could not
-attend the Prophet \hon{\PBUH}{\BODY} daily. So he would go one day himself and
+visit the Prophet \hon{\PBUH}{\BODY} daily. So he would go one day himself and
 send his brother in faith the next day so that he could learn the words of the
 Messenger \hon{\PBUH}{\BODY} through him. ʿUmar ibn al-Khaṭṭāb
 \hon{\P_HIM}{\BODY} narrated, "A neighbor of mine from the Anṣār and I lived
@@ -1719,7 +1718,7 @@ vol. 38, pp. 295--6, #23260]
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "A person follows the religion
 of his close friend, so let each of you carefully consider whom he
- befriends."[-@@abuesa16,  vol. 3, pp. 386--7, #2549] He \hon{\PBUH}{\BODY}
+befriends."[-@@abuesa16,  vol. 3, pp. 386--7, #2549] He \hon{\PBUH}{\BODY}
 further warned against sitting with innovators in religion and those enslaved by
 their desires.
 
@@ -1752,7 +1751,7 @@ Book of Allāh and the Sunnah of His Messenger."[@@malik16, vol. 2, p. 339,
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, “Indeed, Allāh is pleased with
 three things for you and displeased with three things. He is pleased that you
-worship Him and associate no partners with Him, that you all hold fast to the
+worship Him and associate no partners with Him, and that you all hold fast to the
 Rope of Allāh and do not become divided, and He is displeased with idle talk,
 asking too many questions, and squandering wealth.”[-@@muslim, vol. 4, p. 476,
 #1761]
@@ -1772,7 +1771,7 @@ concerning which Allāh Most High gave emphatic instruction in His
 Book.”[-@@majmu3fatawa, vol. 22, p. 359]
 
 Abū Shurayḥ al-Khuzāʿī \hon{\P_HIM}{\BODY} reported, “The Messenger of Allāh
-\hon{\PBUH}{\BODY} came out to us and said, "Rejoice, and rejoice! Do you not
+\hon{\PBUH}{\BODY} came out to us and said, "Rejoice, rejoice! Do you not
 testify that there is no deity worthy of worship except Allāh and that I am the
 Messenger of Allāh?" They replied, "Yes." He \hon{\PBUH}{\BODY} said, "Indeed,
 this Quran is a rope---one end of it is in the Hand of Allāh, and the other end
@@ -1865,7 +1864,7 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-(I Swear) by the (passage of) time! Surely humanity is in (grave) loss, except
+[I Swear] by the [passage of] time! Surely humanity is in [grave] loss, except
 those who have faith, do good, and urge each other to the truth, and urge each
 other to perseverance. (Sūrat al-ʿAṣr, Q103:1--3)
 \AYAH_END

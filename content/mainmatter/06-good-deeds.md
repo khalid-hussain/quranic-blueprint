@@ -73,14 +73,14 @@ _sakhāwah_ (generosity) and _fayyāḍīyah_ (magnanimity).
 
 Generosity manifests in many forms, including:
 
-- Forgiving one's rightful dues for others;
-- Giving surplus wealth to others;
-- Giving despite one's own need;
-- Preferring others over oneself (_īthār_);
-- Spending one's physical strength in helping others;
-- Using one's intellect for the benefit of others;
-- Enduring personal risk to protect others or uphold truth; and
-- Even sacrificing one's life in the path of justice.
+- forgiving one's rightful dues for others;
+- giving surplus wealth to others;
+- giving despite one's own need;
+- preferring others over oneself (_īthār_);
+- spending one's physical strength in helping others;
+- using one's intellect for the benefit of others;
+- enduring personal risk to protect others or uphold truth; and
+- even sacrificing one's life in the path of justice.
 
 Thus, generosity is not limited to wealth; it encompasses every form of selfless
 giving.
@@ -90,11 +90,10 @@ otherwise it will be tied up from you."[-@@bukhari, vol. 2, p. 22, #1433]
 Meaning: if you withhold from others, Allāh will withhold from you.
 
 The Prophet \hon{\PBUH}{\BODY} once asked the Companions, "Which of you loves
-his own wealth more than the wealth of his heirs?" They replied, "None of us
-considers the wealth of his heirs more beloved than his own."
-
-He \hon{\PBUH}{\BODY} said, "Your wealth is what you send ahead, and what you
-leave behind belongs to your heirs."[-@@bukhari, vol. 5, pp. 424--5, #6442]
+the wealth of his heirs more than his own wealth?" They replied, "None of us
+considers the wealth of his heirs more beloved than his own." He
+\hon{\PBUH}{\BODY} said, "Your wealth is what you send ahead, and what you leave
+behind belongs to your heirs."[-@@bukhari, vol. 5, pp. 424--5, #6442]
 
 The Prophet \hon{\PBUH}{\BODY} said, “There is no envy except in two cases: a
 person to whom Allāh has granted wealth and who spends it generously in the
@@ -128,7 +127,7 @@ However, the favors of Allāh upon us can never be repaid. Therefore, the way to
 "lend to Allāh" is to serve His servants---to assist those in need and support
 beneficial causes.
 
-Clearly, Allāh is not in need of any loan. Rather, giving a "loan to Allāh"
+Clearly, Allāh is not in need of any loan. Rather, "giving a loan to Allāh"
 means helping His needy servants and spending in paths that are pleasing to Him.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said that on the Day of Judgment,
@@ -138,13 +137,13 @@ servant was ill and had he visited him, he would have found Allāh with him.
 
 Allāh will then say, "O son of Ādam! I asked you for food, and you did not feed
 Me." The servant will reply that Allāh is the Lord of the worlds. Allāh will say
-that His servant asked for food and had he fed him, he would have found his
+that His servant asked for food and had he fed him, he would have found its
 reward with Allāh.
 
 Allāh will then say, "O son of Ādam! I asked you for water, and you did not give
 Me water." The servant will reply that Allāh is the Lord of the worlds. Allāh
 will say that His servant asked for water and had he given it, he would have
-found it with Allāh.[-@@muslim, vol. 6, p. 433, #2651]
+found its reward with Allāh.[-@@muslim, vol. 6, p. 433, #2651]
 
 
 ## Loans and Debt
@@ -218,7 +217,7 @@ _amānah_ and must not be disclosed. The Prophet \hon{\PBUH}{\BODY} said, "When 
 man speaks to another and then turns away, it is a trust."[-@@abudawud, vol. 7,
 p. 349, #4787] To expose such a trust is a sign of shamelessness and betrayal.
 
-[Give Sincere Advice]{.smallcaps}: If someone seeks advice, sincere advice
+[Giving Sincere Advice]{.smallcaps}: If someone seeks advice, sincere advice
 should be given. The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Allow people
 to barter amongst themselves, but if one of your brothers seeks advice, then let
 him offer advice."[-@@ahmad, vol. 24, p. 193, #15455]
@@ -239,8 +238,8 @@ religion for the one who does not fulfill his covenant."[-@@ahmad, vol. 19, pp.
 375--6, #12383]
 
 The Prophet \hon{\PBUH}{\BODY} would repay debts with better than what he
-borrowed and emphasized justice in all dealings.[-@@bukhari, vol. 2, pp.
-409-410, #2393; -@@muslim, vol. 5, p. 146. #1874]
+borrowed and emphasized justice in all dealings.[-@@bukhari, vol. 2, pp. 409--10,
+#2393; -@@muslim, vol. 5, p. 146, #1874]
 
 
 ## Modesty (Ḥayāʾ)
@@ -268,7 +267,7 @@ one branch of faith.[-@@bukhari, vol. 1, pp. 21--2, #9]
 The Messenger of Allāh \hon{\PBUH}{\BODY} was extremely modest. During his time,
 there was a man who was excessively shy, to the extent that it caused him loss.
 His brother was becoming upset with him. When the Prophet \hon{\PBUH}{\BODY} saw
-this, he said not to be angry with him, because modesty is part of
+this, he said not to be angry with him because modesty is part of
 faith.[-@@bukhari, vol. 1, p. 28, #24]
 
 However, one should not be shy in understanding religion, speaking the truth,
@@ -370,8 +369,8 @@ from hardship, forgiving faults, suppressing anger, forgiving debts, and every
 correct action through which you bring happiness or comfort to others.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Allāh has prescribed excellence
-in all things. If you kill, kill well; and if you slaughter, slaughter well. Let
-one of you sharpen his blade and spare the animal unnecessary
+(_iḥsān_) in all things. If you kill, kill well; and if you slaughter, slaughter
+well. Let one of you sharpen his blade and spare the animal unnecessary
 suffering."[-@@muslim, vol. 5, p. 285, #2010]
 
 If someone shows kindness to you, you should also show kindness in return. Allāh
@@ -392,9 +391,9 @@ about water, and she replied that there was none nearby and that she was on her
 way to her family. They then brought her to the Prophet \hon{\PBUH}{\BODY}.
 
 The Prophet \hon{\PBUH}{\BODY} said, "Pour into our vessels." They took water
-from her skins, and then, "he \hon{\PBUH}{\BODY} tied the mouths of the
+from her skins, and then he \hon{\PBUH}{\BODY} tied the mouths of the
 water-skins, invoked blessings, and the Companions drank and filled their
-containers." Afterwards, the Prophet \hon{\PBUH}{\BODY} said, "Gather for her
+containers. Afterwards, the Prophet \hon{\PBUH}{\BODY} said, "Gather for her
 [something]." So they collected food for her.
 
 Then he \hon{\PBUH}{\BODY} said, "We have not diminished your water in the
@@ -714,7 +713,7 @@ Allāh Says,
 
 \AYAH_START
 O believers! When you meet the disbelievers advancing for battle, do not turn
-your backs. (Sūrat al-Anfāl, Q8:15)
+your backs to them. (Sūrat al-Anfāl, Q8:15)
 \AYAH_END
 
 This commands steadfast courage in the face of the enemy. True courage is
@@ -869,11 +868,9 @@ At the Battle of Badr, the Prophet \hon{\PBUH}{\BODY} chose a location for
 encampment. Al-Ḥubāb ibn al-Mundhir \hon{\P_HIM}{\BODY} said, "O Messenger of
 Allāh, is this a place that Allāh has shown you, so we cannot advance or retreat
 from it, or is it opinion and strategy?" The Prophet \hon{\PBUH}{\BODY} replied,
-"Rather, it is opinion and strategy."
-
-He said, "This is not a suitable place. Move forward to the nearest water
-source..." The Prophet \hon{\PBUH}{\BODY} accepted his opinion and acted upon
-it.[-@@sirahibnhisham, vol. 1, p. 620]
+"Rather, it is opinion and strategy." He said, "This is not a suitable place.
+Move forward to the nearest water source..." The Prophet \hon{\PBUH}{\BODY}
+accepted his opinion and acted upon it.[-@@sirahibnhisham, vol. 1, p. 620]
 
 Allāh Says,
 
@@ -889,11 +886,11 @@ And their affairs are conducted by mutual consultation. (Sūrat al-Shūrá, Q42:
 The meaning of a _ḥadīth_ of the Prophet \hon{\PBUH}{\BODY} is that the one who
 is consulted should give sincere and correct advice.
 
-He \hon{\PBUH}{\BODY} said that after faith, the greatest wisdom is to deal
-with people lovingly. A self-opinionated person cannot manage affairs
-successfully, and no one has ever been destroyed due to consultation. If Allāh
-intends someone's destruction, self-conceit and arrogance are the first things
-that ruin him.
+He \hon{\PBUH}{\BODY} said that after faith, the greatest wisdom is to deal with
+people lovingly.[-@@mu3jam_awsat, vol. 6, p. 156, #6070] A self-opinionated
+person cannot manage affairs successfully, and no one has ever been destroyed
+due to consultation. If Allāh intends someone's destruction, self-conceit and
+arrogance are the first things that ruin him.
 
 
 ## Asking the People of Knowledge
@@ -924,10 +921,10 @@ The Prophet \hon{\PBUH}{\BODY} said, "Seeking knowledge is obligatory upon every
 Muslim."[-@@majah14, vol. 1, p. 268, #223]
 
 He \hon{\PBUH}{\BODY} said, "The superiority of the scholar over the worshipper
-is like my superiority over the least of you." Then he said, "Indeed, Allāh, His
-Angels, the inhabitants of the heavens and the earth, even the ant in its hole
-and the fish, send blessings upon those who teach people goodness."[-@@abuesa16,
-vol. 3, p. 550, #2893]
+is like my superiority over the least distinguished of you." Then he said,
+"Indeed, Allāh, His Angels, the inhabitants of the heavens and the earth---even
+the ant in its hole and the fish---send blessings upon those who teach people
+goodness."[-@@abuesa16, vol. 3, p. 550, #2893]
 
 Once, the Prophet \hon{\PBUH}{\BODY} entered the mosque and saw two groups: one
 engaged in supplication and worship, and the other engaged in learning and

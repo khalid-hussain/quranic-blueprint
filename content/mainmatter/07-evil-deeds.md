@@ -93,8 +93,8 @@ prohibits all the ways and means that lead to it. This is from His mercy toward
 His servants, for if He were to permit the means, it would inevitably lead them
 to falling into the prohibited act itself." Iʿlām al-Muwaqqiʿīn -->
 
-Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, “When Allāh, Blessed and Exalted,
-prohibits something, He also prohibits and blocks the means that lead to it.
+Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, “When Allāh, Blessed and Exalted be
+He, prohibits something, He also prohibits and blocks the means that lead to it.
 This gives effect to His prohibition, reinforces it, and prevents people from
 encroaching upon its bounds. Were He to permit the means and avenues leading to
 the prohibited act, that would undermine the prohibition and tempt people to
@@ -187,7 +187,7 @@ consideration. Allāh is displeased with those who swear unnecessarily and
 repeatedly.
 
 The Quran instructs that one should not obey a person who swears excessively and
-is contemptible.
+is contemptible (Q68:10).
 
 The Prophet \hon{\PBUH}{\BODY} said, "Whoever swears an oath to take the right
 of a Muslim unjustly, Allāh will make the Fire obligatory for him and forbid
@@ -203,8 +203,8 @@ swear and instead took the slave back.[-@@malik16, vol. 3, p. 48, #1745]
 
 Allāh has commanded that oaths should not be used as a means of deceiving
 people---by swearing falsely to make others believe what is untrue. The
-Messenger of Allāh \hon{\PBUH}{\BODY} said that whoever takes a false oath will
-prepare his place in Hell.
+Messenger of Allāh \hon{\PBUH}{\BODY} said that whoever takes a false oath
+prepares his place in Hell.[-@@ahmad, vol. 33, p. 142, #19912]
 
 He \hon{\PBUH}{\BODY} said, "The major sins are: associating partners with
 Allāh, disobedience to parents, killing a soul, and false oaths (_al-yamīn
@@ -237,8 +237,8 @@ O believers! Do not betray Allāh and the Messenger, nor betray your trusts know
 
 This _āyah_ contains three commands:
 
-1.  Do not betray Allāh;
-2.  Do not betray the Messenger; and
+1.  Do not betray Allāh.
+2.  Do not betray the Messenger.
 3.  Do not betray one another.
 
 Not betraying Allāh means that once we accept Him as our Lord and Master, we
@@ -313,7 +313,7 @@ measuring are committing actions due to which previous nations were destroyed.
 In the same narration, he \hon{\PBUH}{\BODY} said, “...Whenever immorality
 (_fāḥishah_) becomes widespread among a people and they practice it openly,
 plagues and diseases that were unknown to their predecessors will spread among
-them...”[-@@majah14, vol. 3, pp. 574--5, #4049]
+them...”
 
 <!-- "...and immorality (_zinā_) does not become widespread among a people except
 that plagues and diseases spread among them which were not present among those
@@ -373,11 +373,9 @@ Seeing this, a Companion named ʿAmr ibn ʿAbasah \hon{\P_HIM}{\BODY} rode out
 calling loudly, "Allāhu Akbar! Allāhu Akbar! No treachery!"
 
 Amīr Muʿāwiyah \hon{\P_HIM}{\BODY} called him and asked what the matter was. He
-replied that he had heard the Messenger of Allāh \hon{\PBUH}{\BODY} say, "When
-a treaty is made with a people, it should not be tightened nor loosened until
-its term ends, or it should be openly declared that the treaty has been
-annulled."
-
+replied that he had heard the Messenger of Allāh \hon{\PBUH}{\BODY} say, "When a
+treaty is made with a people, it should not be tightened nor loosened until its
+term ends, or it should be openly declared that the treaty has been annulled."
 Upon hearing this, Amīr Muʿāwiyah \hon{\P_HIM}{\BODY} withdrew his
 forces.[-@@abudawud, vol. 3, p. 551, #2749]
 
@@ -385,7 +383,7 @@ Shaykh al-Islām Ibn Taymīyah \hon{\M_HIM}{\BODY} said, “The Quran and Sunnah
 command the fulfilment of covenants, conditions, pledges, and contracts; the
 discharge of trusts and their proper observance; and they prohibit treachery,
 the breaking of covenants, and betrayal, issuing stern warnings against those
-who commit such acts.”[-@@majmu3fatawa, vol. 145, pp. 145--6]
+who commit such acts.”[-@@majmu3fatawa, vol. 29, pp. 145--6]
 
 <!-- ZAHID REF -->
 <!-- ZAHID REF -->
@@ -437,7 +435,7 @@ Resurrection---unless the accusation is true.”[-@@bukhari, vol. 6, p. 113,
 #6858]
 
 The one who fabricates false accusations is sinful in the sight of Allāh, and
-his testimony is not considered valid.
+his testimony is considered invalid.
 
 Accusing chaste women is an assault on their honor. Therefore, its punishment is
 that whoever does so and fails to produce the legally required witnesses shall
@@ -499,9 +497,6 @@ people."[-@@ahmad, vol. 45, p. 575, #27598]
 <!-- "Those who go about spreading tales, causing separation
 between loved ones, and seeking corruption for the innocent." -->
 
-Those who go about spreading malicious gossip, sowing discord among loved ones,
-and seeking to cause hardship for innocent people.
-
 Once, the Messenger of Allāh \hon{\PBUH}{\BODY} passed by two graves and said,
 “They are being punished, and they are not being punished for anything that
 would seem particularly serious.” He then explained, “Indeed, one of them did
@@ -547,25 +542,23 @@ of their dead brother? You would despise that! And fear Allāh. Surely Allāh is
 \AYAH_END
 
 The Prophet \hon{\PBUH}{\BODY} said, "Do you know what backbiting is?" They
-said, "Allāh and His Messenger know best."
-
-He \hon{\PBUH}{\BODY} said, "It is to mention about your brother that which he
-dislikes." It was said, "What if what I say about my brother is true?" He
-\hon{\PBUH}{\BODY} said, "If what you say about him is true, then you have
-backbitten him; and if it is not true, then you have slandered him."[-@@muslim,
-vol. 6, pp. 449--50, #2672]
+said, "Allāh and His Messenger know best." He \hon{\PBUH}{\BODY} said, "It is to
+mention about your brother that which he dislikes." It was said, "What if what I
+say about my brother is true?" He \hon{\PBUH}{\BODY} said, "If what you say
+about him is true, then you have backbitten him; and if it is not true, then you
+have slandered him."[-@@muslim, vol. 6, pp. 449--50, #2672]
 
 Backbiting is not limited to the tongue alone; it can also be committed through
 gestures, actions, and expressions. For example, if a person is lame and someone
 mimics his walk, that is also backbiting.
 
 ʿĀʾishah bint Abī Bakr \hon{\P_TWO}{\BODY} said, "I said to the Prophet
-\hon{\PBUH}{\BODY}, 'It is enough for you about Ṣafīyah that she is
-such-and-such'---meaning that she was short. He \hon{\PBUH}{\BODY} said, 'You
-have said a word which, if it were mixed with the water of the sea, it would
-have polluted it.' She said, 'I also imitated a person in front of him.' He
-\hon{\PBUH}{\BODY} said, 'I do not like that I should imitate someone even if I
-were given such-and-such.'"[-@@abudawud, vol. 7, p. 352, #4794]
+\hon{\PBUH}{\BODY}, ‘It is enough for you to know this about Ṣafiyyah,’ ”
+meaning that she was short in stature. He \hon{\PBUH}{\BODY} said, "You have
+said a word which, if it were mixed with the water of the sea, it would have
+polluted it." She said, "I also imitated a person in front of him." He
+\hon{\PBUH}{\BODY} said, "I do not like that I should imitate someone even if I
+were given such-and-such."[-@@abudawud, vol. 7, p. 352, #4794]
 
 Allāh has described backbiting by saying, "Would any of you like to eat the
 flesh of his dead brother?" From this, it is understood that backbiting is like
@@ -575,7 +568,7 @@ The Prophet \hon{\PBUH}{\BODY} said, "When I was taken up (on the Night of
 Miʿrāj), I passed by people who had copper nails with which they were scratching
 their faces and chests. I said, 'Who are these, O Jibrīl?' He said, 'These are
 the ones who used to eat the flesh of people and dishonor them.'"[-@@abudawud,
-vol. 7, pp. 353--4, 4796]
+vol. 7, pp. 353--4, #4796]
 
 There are certain situations where mentioning another's faults becomes
 permissible and is no longer sinful. These situations generally include:
@@ -596,11 +589,11 @@ beware of him." -->
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, “Why do you hold back from
 speaking about a wicked person? How else will people recognize him? Speak openly
-about his faults so that they may be on their guard against
+about his faults so that people may be on their guard against
 him.”[@@nawadir_usul, vol. 4, p. 203, #917]
 
 He \hon{\PBUH}{\BODY} said, "Help your brother whether he is an oppressor or
-oppressed." They said, "O Messenger of Allāh, we help him if he is oppressed,
+oppressed." The Companions said, "O Messenger of Allāh, we help him if he is oppressed,
 but how do we help him if he is an oppressor?" He \hon{\PBUH}{\BODY} said, "By
 preventing him from oppressing."[-@@bukhari, vol. 2, p. 436, #2444]
 
@@ -694,7 +687,7 @@ Messenger \hon{\PBUH}{\BODY}, no Muslim should commit such an error.
 <!-- Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, "Whoever busies himself with the
 faults of others will be tested with his own faults." al-Fawāʾid -->
 
-Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, ““Blessed is the one whose own
+Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, “Blessed is the one whose own
 faults keep him occupied rather than the faults of others. Woe to the one who
 forgets his own faults and devotes himself to the faults of others. This is a
 sign of misery, just as the former is a sign of felicity.”[-@@tariq_hijratayn,
@@ -734,9 +727,9 @@ sat with him and spoke to him for a while. When I got up to leave, he rose and
 walked with me to see me off. At that time, my accommodation was in the house of
 Usāmah ibn Zayd. Two men from the Anṣār happened to pass by. When they saw the
 Prophet \hon{\PBUH}{\BODY}, they quickened their pace. He said, ‘Take it easy!
-This is Ṣafiyyah bint Ḥuyayy.’ They exclaimed, ‘Glory be to Allāh, Messenger of
+This is Ṣafiyyah bint Ḥuyayy.’ They exclaimed, ‘Glory be to Allāh, O Messenger of
 Allāh!’ He replied, ‘Shayṭān flows through a person like blood. I feared that he
-might cast some suspicion—or something evil—into your hearts.’”[-@@bukhari, vol.
+might cast some suspicion (or something evil) into your hearts.’ ”[-@@bukhari, vol.
 3, p. 211, #3281]
 
 The conclusion is that the Prophet \hon{\PBUH}{\BODY} removed even the
@@ -801,15 +794,12 @@ one is given a gift better and more expansive than patience."[-@@bukhari, vol.
 > So I said, "O Messenger of Allāh, by the One Who sent you with the truth, I
 > will never ask anyone for anything after you until I leave this world."
 
-> Then Abū Bakr used to call him to give him something, but he refused to accept
-> anything from him. Then ʿUmar called him to give him something, but he
-> refused. Then ʿUmar said, "O Muslims! I bear witness over you concerning Ḥakīm
-> that I offer him his share of this  (spoils of war), but he refuses to take
-> it."
-
-> So Ḥakīm did not take anything from anyone after the Messenger of Allāh
-> \hon{\PBUH}{\BODY} until he died."[-@@bukhari, vol. 2, pp. 37--8, #1472]
-
+Then Abū Bakr used to call him to give him something, but he refused to accept
+anything from him. Then ʿUmar called him to give him something, but he refused.
+Then ʿUmar said, "O Muslims! I bear witness over you concerning Ḥakīm that I
+offer him his share of this  (spoils of war), but he refuses to take it." Thus,
+Ḥakīm did not take anything from anyone after the Messenger of Allāh
+\hon{\PBUH}{\BODY} until he died."[-@@bukhari, vol. 2, pp. 37--8, #1472]
 
 This affected Ḥakīm so deeply that thereafter he never accepted a gift from
 anyone.
@@ -981,8 +971,8 @@ ground. A Bedouin present said, "What kind of sitting is this?" The Prophet
 \hon{\PBUH}{\BODY} replied, "Allāh has made me a noble servant, not an arrogant
 or tyrannical one."[-@@shu3abeman, vol. 8, p. 36, #5411]
 
-On another occasion, he \hon{\PBUH}{\BODY} said, "...Shall I inform you who the
-people of Hell are? They said, "Yes." He \hon{\PBUH}{\BODY} said, "Every harsh,
+On another occasion, he \hon{\PBUH}{\BODY} said, “...Shall I inform you who the
+people of Hell are?” They said, “Yes.” He \hon{\PBUH}{\BODY} said, "Every harsh,
 violent, and arrogant person."[-@@bukhari, vol. 4, pp. 307--8, #4918]
 
 <!-- ZAHID REF: This might be just the hadith -->
@@ -1133,19 +1123,9 @@ person to whom Allāh has granted wealth and who spends it generously in the
 cause of truth, and a person to whom Allāh has granted wisdom, by which he
 judges and which he teaches to others.”[-@@bukhari, vol. 1, p. 62, #73]
 
-Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, "Envy is to wish for the removal of
-Allāh's blessing from its possessor, and this is its first level. The second
-level is to wish that harm and misfortune accompany him constantly, like a
-shadow that follows its object. At this level, the envier wishes that the one he
-envies remains ignorant, poor, weak, and cut off from Allāh. He wishes
-deficiency in his religion. In reality, such a person hates what Allāh has
-decreed and granted to His servants."
-
 Ibn al-Qayyim \hon{\M_HIM}{\BODY} identifies three levels of envy. The first is
 the one where one wishes for the removal of another person's blessing and acting
-upon that envy through the heart, tongue, or limbs.
-
-He then explains the second:
+upon that envy through the heart, tongue, or limbs. He then explains the second:
 
 > The second is wishing that another person should remain deprived of blessings.
 > Such a person resents the prospect of Allāh granting His servant any blessing.
@@ -1216,12 +1196,12 @@ whole body responds to it with sleeplessness and fever."[-@@bukhari, vol. 5,
 p. 253, #6011] This is how Muslims should be---if even one suffers, all should
 feel the pain.
 
-The Prophet \hon{\PBUH}{\BODY} said, "A Muslim is the brother of
-another Muslim: he does not wrong him, nor abandon him. Whoever fulfills the
-need of his brother, Allāh will fulfill his need. Whoever relieves a Muslim of a
-hardship, Allāh will relieve him of a hardship on the Day of Resurrection.
-Whoever conceals a Muslim, Allāh will conceal him on the Day of Resurrection."
-[-@@bukhari, vol. 2, p. 435, #2442]
+The Prophet \hon{\PBUH}{\BODY} said, "A Muslim is the brother of another Muslim:
+he does not wrong him, nor abandon him. Whoever fulfills the need of his
+brother, Allāh will fulfill his need. Whoever relieves a Muslim of a hardship,
+Allāh will relieve him of a hardship on the Day of Resurrection. Whoever
+conceals a Muslim, Allāh will conceal him on the Day of
+Resurrection."[-@@bukhari, vol. 2, p. 435, #2442]
 
 He \hon{\PBUH}{\BODY} said, "A believer is the mirror of another believer, and a
 believer is the brother of another believer. He protects him from loss and
@@ -1312,11 +1292,9 @@ And do not throw yourselves into destruction. (Sūrat al-Baqarah, Q2:195)
 \AYAH_END
 
 This _āyah_ shows that one must not engage in actions whose outcome is
-destruction and ruin.
-
-Some people misunderstand this _āyah_ to mean that one should never face danger or
-hardship. This is incorrect because, at times, avoiding hardship and danger
-itself leads to destruction and ruin.
+destruction and ruin. Some people misunderstand this _āyah_ to mean that one
+should never face danger or hardship. This is incorrect because, at times,
+avoiding hardship and danger itself leads to destruction and ruin.
 
 Abū Ayyūb al-Anṣārī \hon{\P_HIM}{\BODY} said,
 
@@ -1324,7 +1302,7 @@ Abū Ayyūb al-Anṣārī \hon{\P_HIM}{\BODY} said,
 > to His Prophet \hon{\PBUH}{\BODY} and made Islam prevail. We said to one
 > another, “Come, let us stay with our wealth and put it in order.” Thereupon,
 > Allāh, Mighty and Majestic, revealed: “Spend in the way of Allāh, and do not
-> cast yourselves into destruction” (Sūrat al-Baqarah, Q2:195) Thus, casting
+> cast yourselves into destruction,” (Sūrat al-Baqarah, Q2:195). Thus, casting
 > oneself into destruction meant staying behind to attend to one’s wealth and
 > put it in order, while abandoning Jihād.[-@@abudawud, vol. 4, p. 376, #2500]
 
@@ -1403,13 +1381,13 @@ believers. (Sūrat Āl ʿImrān, Q3:139)
 
 From this _āyah_, two lessons are learned.
 
-First: A person should not be lazy. A lazy person can never succeed. One should
-be active and hardworking and must not show laziness in any task. Allāh grants
-success to the one who strives and works hard.
+[First]{.smallcaps}: A person should not be lazy. A lazy person can never
+succeed. One should be active and hardworking and must not show laziness in any
+task. Allāh grants success to the one who strives and works hard.
 
-Second: If at any time hardship occurs or failure is faced in a matter, one
-should not waste time in grief. Instead, one should consider that time valuable
-and use it to make up for the loss.
+[Second]{.smallcaps}: If at any time hardship occurs or failure is faced in a
+matter, one should not waste time in grief. Instead, one should consider that
+time valuable and use it to make up for the loss.
 
 The result of these two qualities is that if faith is sincere, success and
 elevation will surely be attained.
@@ -1553,11 +1531,11 @@ the earth is every action that leads to harm in religion or worldly affairs." --
 <!-- He also said, "The objective of the Sharīʿah is to bring about benefit and
 prevent corruption." Majmūʿ al-Fatāwā -->
 
-He also said, “The Sharīʿah aims to secure benefits and bring them to
-completion, while preventing harm and reducing it as far as possible. When two
-benefits cannot both be attained, it seeks to secure the greater of the two; and
-when two harms cannot both be avoided, it seeks to avert the greater of the
-two.”[-@@majmu3fatawa, vol. 23, p. 343]
+Shaykh al-Islām Ibn Taymīyah \hon{\M_HIM}{\BODY} said, “The Sharīʿah aims to
+secure benefits and bring them to completion, while preventing harm and reducing
+it as far as possible. When two benefits cannot both be attained, it seeks to
+secure the greater of the two; and when two harms cannot both be avoided, it
+seeks to avert the greater of the two.”[-@@majmu3fatawa, vol. 23, p. 343]
 
 <!-- OLD TRANSLATION
 Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, "The Sharīʿah is built upon
@@ -1640,12 +1618,13 @@ said, "If one of you must praise his brother, let him say, 'I think so-and-so is
 such-and-such, and Allāh knows best about him, and I do not purify anyone before
 Allāh,' if he truly knows that of him." -->
 
-“Woe to you! You have ruined your companion! (lit. you have cut the neck of your
-companion)” he said this several times. “If any of you simply must praise
-someone, let him say, ‘I consider him to be such-and-such,’ if he genuinely
-believes that to be the case. Allāh is the One Who will judge him, and no one
-should declare anyone to be pure before Allāh.”[-@@bukhari, vol. 5, pp. 270--1,
-#6061]
+Once, someone was mentioned in the presence of the Prophet \hon{\PBUH}{\BODY},
+and a man praised him. The Prophet \hon{\PBUH}{\BODY} said, “Woe to you! You
+have ruined your companion! (lit. you have cut the neck of your companion).” He
+said this several times. “If any of you simply must praise someone, let him say,
+‘I consider him to be such-and-such,’ if he genuinely believes that to be the
+case. Allāh is the One Who will judge him, and no one should declare anyone to
+be pure before Allāh.”[-@@bukhari, vol. 5, pp. 270--1, #6061]
 
 <!-- OLD TRANSLATION
 The Prophet Muhammad \hon{\PBUH}{\BODY} said, "Three things are destructive:
@@ -1904,7 +1883,7 @@ over any of our affairs and takes even a needle secretly has committed _ghulūl_
 (misappropriation) and will have to bring it on the Day of Judgment." -->
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, “Whoever among you is appointed
-by us to a position of responsibility and conceals even a needle---or anything
+by us to a position of responsibility and conceals a needle---or anything
 greater than that---will be guilty of misappropriation and will have to answer
 for it on the Day of Resurrection.”[-@@muslim, vol. 5, p. 157, #1881]
 
@@ -2205,10 +2184,10 @@ Muslim.
     sober. Many murders and fights occur because of it, and it causes negligence
     toward religious and worldly duties. In a _ḥadīth_, the Prophet
     \hon{\PBUH}{\BODY} said, "The adulterer does not commit adultery while he is
-    a believer, the thief does not steal while he is a believer, and the one who
-    drinks alcohol does not drink it while he is a believer."[-@@bukhari, vol.
-    2, p. 450, #2475] He \hon{\PBUH}{\BODY} also said, "From among the signs of
-    the Hour is that knowledge will be taken away, ignorance will prevail,
+    a believer, the one who drinks alcohol does not drink it while he is a
+    believer, and the thief does not steal while he is a believer."[-@@bukhari,
+    vol. 5, p. 90, #5578] He \hon{\PBUH}{\BODY} also said, "From among the signs
+    of the Hour is that knowledge will be taken away, ignorance will prevail,
     alcohol will be drunk, and fornication will become widespread."[-@@bukhari,
     vol. 1, p. 68, #80]
 
@@ -2264,8 +2243,8 @@ near it. This means that all actions that lead to immodesty and immorality must
 be avoided.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "The adulterer does not commit
-adultery while he is a believer, the thief does not steal while he is a
-believer, and the one who drinks alcohol does not drink it while he is a
+adultery while he is a believer, the one who drinks alcohol does not drink it
+while he is a believer, and the thief does not steal while he is a
 believer."[-@@bukhari, vol. 5, p. 90, #5578]
 
 The gaze greatly influences the unlawful relationship between men and women.

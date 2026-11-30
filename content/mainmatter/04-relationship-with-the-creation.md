@@ -43,7 +43,7 @@ forbidding what is wrong is charity for you..."[-@@abuesa16, vol. 3, pp. 165--6,
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Whoever among you sees an evil,
 let him change it with his hand. If he cannot, then with his tongue. If he
 cannot, then with his heart---and that is the weakest level of
-faith."[-@@muslim, vol. 1, p. 400, p. 400, #41]
+faith."[-@@muslim, vol. 1, p. 400, #41]
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "When a sin is committed on
 earth, the one who witnesses it and hates it is like one who was absent, and the
@@ -151,7 +151,7 @@ When presenting a new idea, people generally adopt one of three approaches:
 2. They offer sincere advice that touches the heart.
 3. They refute opposing arguments in a dignified way.
 
-The first is wisdom, the second is good counsel, and the third is refined
+The first is wisdom, the second is good counsel, and the third is reasoned
 debate.
 
 Islam teaches that there is no compulsion in religion. Faith is a matter of
@@ -186,7 +186,7 @@ what you do not do. (Sūrat al-Ṣaff, Q61:2--3)
 
 If you do not act upon what you say, your words will have no effect on others.
 Allāh further says, "Do you command people to righteousness while forgetting
-your own selves?"
+your own selves?" (Q2:44).
 
 This means that whatever a person says with his tongue, he must also act upon it
 himself. Otherwise, his words will have no effect on people.
@@ -271,7 +271,7 @@ deserving of my good companionship?" He replied, "Your mother." The man asked,
 father."[-@@bukhari, vol. 5, pp. 237--8 #5971]
 
 Allāh says in the Quran that you must treat your parents with goodness. If one
-or both of them reach old age in your presence, do not even say 'uff' to them,
+or both of them reach old age in your presence, do not even say "uff" to them,
 do not scold them, and speak to them with respect. Obey them, and say, "My Lord,
 have mercy upon them, just as they raised me when I was small." (Sūrat al-Isrāʾ,
 Q17:23--4)
@@ -302,12 +302,12 @@ parents.
 Allāh Says,
 
 \AYAH_AR_START
-يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ قُوٓاْ أَنفُسَكُمۡ وَأَهۡلِيكُمۡ نَارٗا
+يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ قُوٓاْ أَنفُسَكُمۡ وَأَهۡلِيكُمۡ نَارٗا وَقُودُهَا ٱلنَّاسُ وَٱلۡحِجَارَةُ
 \AYAH_AR_END
 
 \AYAH_START
-O believers, protect yourselves and your families from a Fire. (Sūrat al-Taḥrīm,
-Q66:6)
+O believers, protect yourselves and your families from a Fire whose fuel is
+people and stones... (Sūrat al-Taḥrīm, Q66:6)
 \AYAH_END
 
 
@@ -387,10 +387,11 @@ fragrance on him.[-@@bukhari, vol. 1, p. 166, #267]
 
 Once, a poor trader asked Asmāʾ bint Abī Bakr \hon{\P_TWO}{\BODY} for permission
 to sell goods in the shade of her wall. She wished to permit him but did not
-want to do so without her husband al-Zubayr's consent. She told the man to
-return when al-Zubayr was present. When he came again and sought permission,
-al-Zubayr objected at first, then relented. Once Asmāʾ realized her husband's
-approval, she granted permission.[-@@muslim, vol. 5, pp. 547--8, #2241/1]
+want to do so without her husband al-Zubayr's \hon{\P_HIM}{\BODY} consent. She
+told the man to return when al-Zubayr was present. When he came again and sought
+permission, al-Zubayr objected at first, then relented. Once Asmāʾ realized her
+husband's approval, she granted permission.[-@@muslim, vol. 5, pp. 547--8,
+#2241/1]
 
 On another occasion, the Prophet \hon{\PBUH}{\BODY} noticed silver rings in
 ʿĀʾishah's hand and asked what they were. She replied, "I made them to beautify
@@ -413,13 +414,13 @@ Live with them in kindness. (Sūrat al-Nisāʾ, Q4:19)
 Allāh has commanded that women be treated with kindness. Kind treatment means
 that no form of oppression or injustice should be committed against them.
 
-Women are an entrustment from Allāh. Their religious education and moral
+Women are an trust from Allāh. Their religious education and moral
 upbringing must be ensured. They should be taught how to become righteous
 mothers, good wives, and devoted servants of Allāh. They must not be allowed to
 follow paths that destroy their worldly life and ruin their Hereafter.
 
 Allāh has granted women specific rights in marriage, divorce, inheritance, and
-daily life---none of these rights may be reduced or denied.
+daily life---none of these rights may be curtailed or denied.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "The best among you are those
 who are best to their wives."[-@@majah14, vol. 2, p. 324, #1968]
@@ -455,11 +456,13 @@ too wept uncontrollably.[@@mu3jam_kabir, vol. 2, p. 687, #2757]
 Allāh Says,
 
 \AYAH_AR_START
-وَبِذِي ٱلۡقُرۡبَىٰ
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-[And show kindness] to relatives. (Sūrat al-Nisāʾ, Q4:36)
+...And be kind to parents, relatives, orphans, the poor, near and distant
+neighbors, close friends, [needy] travelers, and those [bondspeople] in your
+possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -487,11 +490,13 @@ The Companions were exemplary in their conduct toward relatives.
 Allāh Says,
 
 \AYAH_AR_START
-وَٱلۡيَتَٰمَىٰ
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-And show kindness to orphans. (Sūrat al-Nisāʾ, Q4:36)
+...And be kind to parents, relatives, orphans, the poor, near and distant
+neighbors, close friends, [needy] travelers, and those [bondspeople] in your
+possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -543,11 +548,13 @@ wealth should be returned to them.
 Allāh Says,
 
 \AYAH_AR_START
-وَٱلۡمَسَٰكِينِ
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-And show kindness to the needy. (Sūrat al-Nisāʾ, Q4:36)
+...And be kind to parents, relatives, orphans, the poor, near and distant
+neighbors, close friends, [needy] travelers, and those [bondspeople] in your
+possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -604,12 +611,13 @@ the tongue of His Prophet whatever He wills."[-@@bukhari, vol. 5, pp. 258--9,
 Allāh Says,
 
 \AYAH_AR_START
-وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-And show kindness to the near neighbor, the distant neighbor, and the companion
-at your side. (Sūrat al-Nisāʾ, Q4:36)
+...And be kind to parents, relatives, orphans, the poor, near and distant
+neighbors, close friends, [needy] travelers, and those [bondspeople] in your
+possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -650,11 +658,13 @@ or a business partner. All such people must also be treated with kindness.
 Allāh Says,
 
 \AYAH_AR_START
-وَٱبۡنِ ٱلسَّبِيلِ
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-And show kindness to the traveler. (Sūrat al-Nisāʾ, Q4:36)
+...And be kind to parents, relatives, orphans, the poor, near and distant
+neighbors, close friends, [needy] travelers, and those [bondspeople] in your
+possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -769,14 +779,27 @@ The Prophet \hon{\PBUH}{\BODY} said, "Whoever raises two daughters until they
 reach maturity will come on the Day of Resurrection with me like this," and he
 joined his fingers.[-@@muslim, vol. 6, pp. 487--8, #2719]
 
-The Companions competed with one another in caring for daughters. When the
+The Companions competed with one another in caring for daughters. When ʿAlī
+\hon{\P_HIM}{\BODY} intended to leave Makkah, Ḥamzah's orphaned daughter ran
+toward him crying, "Uncle! Uncle!" He lifted her up and gave her to Fāṭimah,
+saying, "Take care of your cousin." When they reached Madīnah, Jaʿfar, Zayd ibn
+Ḥārithah, and ʿAlī disputed over her custody. Jaʿfar said, "She is my uncle's
+daughter, and her maternal aunt is my wife"---referring to Asmāʾ bint ʿUmays.
+Zayd said, "She is my brother's daughter." ʿAlī said, "I am the one who took
+her, and she is my uncle's daughter." The Prophet \hon{\PBUH}{\BODY} ruled, “The
+girl shall remain with her maternal aunt, for a maternal aunt is like a mother.”[-@@ahmad,
+vol. 2, pp. 160--1, #770]
+
+<!-- The Companions competed with one another in caring for daughters. When the
 Prophet \hon{\PBUH}{\BODY} intended to leave Makkah, Ḥamzah's orphaned daughter
 ran toward him crying, "Uncle! Uncle!" ʿAlī \hon{\P_HIM}{\BODY} lifted her up
 and gave her to Fāṭimah. Jaʿfar and Zayd \hon{\P_TWO}{\BODY} also laid claim to
 her guardianship.
 
 The Prophet \hon{\PBUH}{\BODY} ruled, "The maternal aunt is like the mother,"
-and placed the child in her care.[-@@bukhari, vol. 2, pp. 558--9, #2699]
+and placed the child in her care.[-@@bukhari, vol. 2, pp. 558--9, #2699] -->
+
+
 
 
 ## Conduct with the Sick
@@ -804,16 +827,16 @@ servants to show kindness to them.
 another Muslim---one of them is that he visits him when he is sick."[-@@bukhari,
 vol. 1, p. 625, #1240] -->
 
-He \hon{\PBUH}{\BODY} said, "Every Muslim has five rights over another Muslim:
-responding to the greeting, visiting the sick, accepting invitations, saying,
-'may Allāh have mercy on you,' when he sneezes, and accompanying the funeral."
-[-@@bukhari, vol. 1, p. 625, #1240]
+The Prophet \hon{\PBUH}{\BODY} said, "Every Muslim has five rights over another
+Muslim: responding to the greeting, visiting the sick, accepting invitations,
+saying, 'may Allāh have mercy on you,' when he sneezes, and accompanying the
+funeral."[-@@bukhari, vol. 1, p. 625, #1240]
 
-The Prophet \hon{\PBUH}{\BODY} said, "Whoever visits a sick person in the
-evening is accompanied by seventy thousand angels, who pray for his forgiveness
-until morning, and he is granted a garden harvest in Paradise. Whoever visits a
-sick person in the morning is accompanied by seventy thousand angels, who pray
-for his forgiveness until evening."[-@@abudawud, vol. 5, p. 245, #3087]
+He \hon{\PBUH}{\BODY} said, "Whoever visits a sick person in the evening is
+accompanied by seventy thousand angels, who pray for his forgiveness until
+morning, and he is granted a garden harvest in Paradise. Whoever visits a sick
+person in the morning is accompanied by seventy thousand angels, who pray for
+his forgiveness until evening."[-@@abudawud, vol. 5, p. 245, #3087]
 
 He \hon{\PBUH}{\BODY} also said, "When someone visits a sick person, he
 continues harvesting the fruits of Paradise until he returns."[-@@muslim, vol.
@@ -821,15 +844,16 @@ continues harvesting the fruits of Paradise until he returns."[-@@muslim, vol.
 
 In a _ḥadīth qudsī_, Allāh will say on the Day of Judgment, "O son of Adam, I
 was sick and you did not visit Me." The servant will reply, "O Lord, how could I
-visit You when You are the Lord of the worlds?"
-
-Allāh will say, "Did you not know that My servant was sick and you did not visit
-him? Had you visited him, you would have found Me with him."[-@@muslim, vol. 6,
-p. 433, #2651]
+visit You when You are the Lord of the worlds?" Allāh will say, "Did you not
+know that My servant was sick and you did not visit him? Had you visited him,
+you would have found Me with him."[-@@muslim, vol. 6, p. 433, #2651]
 
 When Saʿd ibn Muʿādh \hon{\P_HIM}{\BODY} was wounded, the Prophet
-\hon{\PBUH}{\BODY} ordered a tent erected in the mosque so he could frequently
-visit him.[-@@bukhari, vol. 1, p. 268, #463]
+\hon{\PBUH}{\BODY} ordered that a tent be erected in the mosque so that he could
+visit him frequently.[-@@bukhari, vol. 1, p. 268, #463]
+
+
+
 
 The Prophet \hon{\PBUH}{\BODY} also visited sick Jews and hypocrites, showing that
 visiting the sick is permitted even for non-Muslims.
@@ -993,7 +1017,7 @@ If any of the polytheists seeks your protection, then grant him protection.
 
 
 The Quran also commands good conduct toward parents, even if they are
-polytheists.
+polytheists (Q31:15).
 
 Fulfilling treaties with non-Muslims is described as a sign of piety:
 

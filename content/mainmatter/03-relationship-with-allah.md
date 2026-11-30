@@ -51,7 +51,7 @@ widespread saying without a chain of transmission.]
 
 True honor in the sight of Allāh is based on _taqwá_. The Quran states that the
 most honored of people before Allāh is the one who possesses the greatest
-_taqwá_.
+_taqwá_ (Q49:13).
 
 Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, “_Taqwá_ has three levels. The
 first is to guard the heart and limbs against sins and forbidden acts. The

@@ -28,7 +28,7 @@ worship.
 
 From this, it becomes clear that in order for a good deed to be counted as
 worship, it is necessary that it be accompanied by a pure and sincere intention.
-If you give someone millions of rupees in order to gain fame for yourself, that
+If you give someone millions of dollars in order to gain fame for yourself, that
 is not worship. But if you give even a few coins to someone seeking the pleasure
 of Allāh, then that is a great act of worship.
 
@@ -53,7 +53,7 @@ So remember Allāh as He has taught you. (Sūrat al-Baqarah, Q2:239)
 \AYAH_AR_END
 
 \AYAH_START
-Say, (O Prophet), "If you (sincerely) love Allāh, then follow me; Allāh will
+Say, [O Prophet], "If you [sincerely] love Allāh, then follow me; Allāh will
 Love you and Forgive your sins. For Allāh is All-Forgiving, Most Merciful."
 (Sūrat Āl ʿImrān, Q3:31)
 \AYAH_END
@@ -66,8 +66,8 @@ Love you and Forgive your sins. For Allāh is All-Forgiving, Most Merciful."
 \AYAH_START
 Say, "Obey Allāh and obey the Messenger. But if you turn away, then he is only
 responsible for his duty, and you are responsible for yours. And if you obey
-him, you will be (rightly) guided. The Messenger's duty is only to deliver (the
-Message) clearly." (Sūrat al-Nūr, Q24:54)
+him, you will be [rightly-]guided. The Messenger's duty is only to deliver [the
+Message] clearly." (Sūrat al-Nūr, Q24:54)
 \AYAH_END
 
 
@@ -133,20 +133,23 @@ al-Baqarah, Q2:43)
 
 _Ṣalāh_ linguistically means _duʿāʾ_ (supplication). Technically, it means to
 worship Allāh with statements and actions that are known to start with a
-_takbīr_ and end with a _taslīm_. The five daily prayers were legislated on
-the Night of Isrāʾ wa al-Miʿrāj one and a half years before the Hijrah. Angel
-Jibrīl \hon{\S_HIM}{\BODY} was sent the next morning, when the sun passed its
-zenith, to teach the Prophet \hon{\PBUH}{\BODY} the respective times of the
-prayers.
+_takbīr_ and end with a _taslīm_. The five daily prayers were prescribed on the
+Night of Isrāʾ wa al-Miʿrāj, approximately one and a half years before the
+Hijrah. The following day, when the sun passed its zenith, Angel Jibrīl
+\hon{\S_HIM}{\BODY} descended and taught the Prophet \hon{\PBUH}{\BODY} the
+prescribed times of the prayers.[-@@tafsir_ibnkathir, vol. 6, p. 514;
+-@@tafsir_qurtubi, vol. 10, p. 211]
 
 Among the acts of worship in Islam, _ṣalāh_ holds the highest rank. As long as a
 Muslim's senses and awareness are intact, he cannot abandon _ṣalāh_. The Quran
 has placed strong emphasis on it. Laziness in _ṣalāh_ has been described as a
 sign of hypocrisy, and abandoning it has been described by the Messenger of
 Allāh \hon{\PBUH}{\BODY} as a sign of disbelief. The Quran warns those who are
-heedless in their _ṣalāh_. When the disbelievers will be asked why they are in
-Hell, they will reply that they were among those who did not pray.[^saqr]
+heedless in their _ṣalāh_. [^heedless_salah] When the disbelievers will be asked
+why they are in Hell, they will reply that they were among those who did not
+pray.[^saqr]
 
+[^heedless_salah]: In reference to Sūrat al-Māʿūn (Q107:4--5).
 [^saqr]: In reference to Sūrat al-Muddathir (Q74:42--3).
 
 _Ṣalāh_ deters a person from shamelessness and immorality. Allāh Says,
@@ -180,10 +183,11 @@ wounded, he was awakened for the Fajr prayer that morning. He said, "There is no
 share in Islam for the one who abandons the prayer," and he performed the prayer
 in that condition.[-@@malik16, vol. 1, p. 311, #91]
 
-Ḥusayn ibn ʿAlī \hon{\P_TWO}{\BODY} was on the battlefield of Karbalāʾ. The
+Al-Ḥusayn ibn ʿAlī \hon{\P_TWO}{\BODY} was on the battlefield of Karbalāʾ. The
 bodies of Companions and loved ones lay before him, and enemies surrounded him
 from all sides. When the time for Ẓuhr prayer arrived, he asked the enemy to
-grant him time so that he could perform the prayer.
+cease fighting so that he and his companions could perform the
+prayer.[-@@bidayah_nihayah, vol. 11, p. 542]
 
 Abū Ṭalḥah al-Anṣārī \hon{\P_HIM}{\BODY} was once praying in his garden when a
 small bird flew about, fluttering back and forth in search of a way out. He
@@ -261,8 +265,8 @@ after the arrival of the Prophet \hon{\PBUH}{\BODY} in Madīnah.
 
 _Zakāh_ refers to spending a fixed, prescribed portion, once every lunar year,
 from wealth that exceeds one's basic needs, on eligible recipients as determined
-by Allāh. Allāh has specified _Zakāh_ recipients or beneficiaries to
-[eight]{.smallcaps} specific categories. These are:
+by Allāh. Allāh has specified [eight]{.smallcaps} categories of people who are
+eligible to receive _Zakāh_. These are:
 
 1.  The Poor
 2.  The Needy
@@ -329,17 +333,18 @@ food and drink.[@@usdghabah, p. 502]
 Allāh Says,
 
 \AYAH_AR_START
-يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ
+يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ كُتِبَ عَلَيۡكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبۡلِكُمۡ لَعَلَّكُمۡ تَتَّقُونَ ١٨٣
 \AYAH_AR_END
 
 \AYAH_START
-O believers, fasting has been prescribed for you. (Sūrat al-Baqarah, Q2:183)
+O believers! Fasting is prescribed for you---as it was for those before you---so
+perhaps you will become mindful [of Allah]. (Sūrat al-Baqarah, Q2:183)
 \AYAH_END
 
 
 It is reported that fasting was legislated in 2 AH in the month of Shaʿbān. The
 Messenger of Allāh \hon{\P_HIM}{\BODY} fasted [nine]{.smallcaps} complete
-Ramaḍāns in his lifetime as per the consensus of the scholars.
+Ramaḍān months in his lifetime as per the consensus of the scholars.
 
 In the course of the year, the month of Ramaḍān arrives once. Allāh has
 Commanded Muslims to observe fasting during this month. Linguistically, _ṣiyām_
@@ -424,7 +429,7 @@ replied, 'The best Jihād for you (women) is an accepted Ḥajj.'"[-@@bukhari,
 vol. 3, p. 6, #2784]
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Whoever performs Ḥajj and does
-not engage in obscenity or commit sin will return (free of sins) as on the day
+not engage in obscenity nor commit sin will return (free of sins) as on the day
 his mother gave birth to him."[-@@bukhari, vol. 2, p. 60, #1521]
 
 A person upon whom Ḥajj becomes obligatory is one who possesses sufficient
@@ -443,7 +448,7 @@ household expenses until his return, and whose route is safe.
     form of Ḥajj is known as a _qārin_. In this form of Ḥajj, a pilgrim performs
     ʿUmrah and Ḥajj together in one _iḥrām_, without exiting _iḥrām_ until the
     Day of Sacrifice. This is the form of Ḥajj that the Prophet
-    \hon{\P_HIM}{\BODY} himself performed.
+    \hon{\PBUH}{\BODY} himself performed.
 
 3.  Ḥajj al-Ifrād: The word _ifrād_ means to do something alone or
     independently. A person intending this form of Ḥajj is known as a _mufrid_.
@@ -496,7 +501,7 @@ to the best of his ability and capacity.
 > pp. 87--8, #3004]
 
 The Prophet \hon{\PBUH}{\BODY} said, "The one who strives to support a widow and
-a poor person is like one who performs Jihād_ in the path of Allāh---or like one
+a poor person is like one who performs Jihād in the path of Allāh---or like one
 who stands in prayer at night and fasts during the day."[-@@bukhari, vol. 4, p.
 507, #5353]
 
@@ -686,8 +691,8 @@ context, prophetic practice, and scholarly consensus.
 2. Restricted by the very next _āyāt_: The same passages in both instances
    immediately state:
 
-   "Fight in the way of Allāh those who fight you, but do not transgress" (Sūrat
-   al-Baqarah, Q2:190) and "If they cease, then there is no aggression except
+   "Fight in the way of Allāh those who fight you, but do not transgress..." (Sūrat
+   al-Baqarah, Q2:190) and "...If they cease, then there is no aggression except
    against the oppressors." (Sūrat al-Baqarah, Q2:193) This clearly limits
    fighting to combatants, prohibits transgression, and mandates cessation when
    hostility ends.

@@ -8,12 +8,12 @@ reformative services left a deep imprint upon Awadh (modern-day Uttar Pradesh in
 India) and beyond.
 
 His birth coincided with a moment of symbolic transition in Indian Islamic
-scholarship. He was born in the very year that ʿAllāmah Shiblī Nuʿmānī (d.
-1914), a radiant sun of knowledge, reform, and intellectual revival, passed
-away. This coincidence recalls a familiar pattern in Islamic scholarly history:
-just as Imam al-Shāfiʿī was born in the year Imam Abū Ḥanīfah passed away, so
-too, with the setting of one great sun of learning, another quietly rose upon
-the land of Nagrām.
+scholarship. He was born in the very year that ʿAllāmah Shiblī Nuʿmānī (d.1914),
+a radiant sun of knowledge, reform, and intellectual revival, passed away. This
+coincidence recalls a familiar pattern in Islamic scholarly history: just as
+Imam al-Shāfiʿī was born in the year Imam Abū Ḥanīfah passed away, so too, with
+the setting of one great sun of learning, another quietly rose upon the land of
+Nagrām.
 
 Shaykh Abū al-ḤasanʿAlī Nadwī \hon{\M_HIM}{\BODY} wrote, "In the thirteenth
 century Hijrī, through Allāh's special Mercy, a new wave of guidance and reform
@@ -48,11 +48,11 @@ according to jurisprudential order. Previously, works on Aḥkām al-Qurʾān
 followed the _sūrah_-based sequence, but in this book, legal chapters were first
 established, followed by sections under which relevant _āyāt_ were collected.
 Then came the translation, followed by explanatory marginal notes. The legal
-positions of the four Imams were also mentioned. Among the books written in India
+positions of the Four Imams were also mentioned. Among the books written in India
 on Aḥkām al-Qurʾān, this work holds significant importance. Accordingly, the
 renowned Indian historian and scholar Mawlānā Sayyid ʿAbd al-Ḥayy al-Ḥasanī
 \hon{\M_HIM}{\BODY} mentioned it in _al-Thaqāfah al-Islāmīyah fī al-Hind_. When
-Nawab Ṣiddīq Ḥasan Khān \hon{\M_HIM}{\BODY} received this book, he wrote a
+Nawāb Ṣiddīq Ḥasan Khān \hon{\M_HIM}{\BODY} received this book, he wrote a
 letter in Arabic to Ḥāfiẓ ʿAbd al-ʿAlī \hon{\M_HIM}{\BODY}, stating, after
 praising his knowledge and scholarship, that although he himself had written a
 book on Aḥkām al-Qurʾān, Ḥāfiẓ Ṣāḥib's work surpassed his own in scholarly
@@ -67,9 +67,9 @@ The Shaykh's grandfather, Shaykh Muḥammad Idrīs al-Nagrāmī, was born on Mon
 distinguished in knowledge, virtue, righteousness, and piety. Besides studying
 under his father, he acquired knowledge from the esteemed Shaykh ʿAbd al-Ḥayy
 Farangī Maḥallī, Mawlānā ʿAbd al-Raḥmān Pānīpatī, and Shaykh ʿAbd al-Ḥaqq, the
-author of _Tafsīr Ḥaqqānī_. In the spiritual sciences, he benefited from the
+author of _Tafsīr-i Ḥaqqānī_. In the spiritual sciences, he benefited from the
 spiritual guide of the age, Mawlānā Faḍl al-Raḥmān of Ganj Muradabad and his
-maternal uncle, the late ʿAbd al-Salām ibn Abī al-Qāsim al-Husaynī al-Wāsiṭī.
+maternal uncle, the late ʿAbd al-Salām ibn Abī al-Qāsim al-Ḥusaynī al-Wāsiṭī.
 Thus he attained a lofty rank in both the outward and inward sciences.
 
 The Shaykh authored many works, and he's most renowned for his seminal
@@ -89,12 +89,12 @@ that had crept into the lives of the people.
 
 Shaykh Muḥammad ʿAlī Mungeri (the founder of Nadwat al-ʿUlamāʾ) personally
 requested Shaykh Idrīs Nagrāmī to have his family become a part of the newly
-born Dārul ʿUlūm Nadwat al-ʿUlamāʾ in Lucknow. Heeding this call, Shaykh Idrīs
-enrolled his sons, Anīs and Nafīs Nagrāmī, at the institution. Shaykh Idrīs
-passed away on the 10th of Ramaḍān in the year 1330\SC{h} (23 August
+established Dārul ʿUlūm Nadwat al-ʿUlamāʾ in Lucknow. Heeding this call, Shaykh
+Idrīs enrolled his sons, Anīs and Nafīs Nagrāmī, at the institution. Shaykh
+Idrīs passed away on the 10th of Ramaḍān in the year 1330\SC{h} (23 August
 1912\SC{ce}).
 
-The late Mawlānā's father, Maulānā Muḥammad Anīs Nagrāmī, was likewise a
+The late Mawlānā's father, Mawlānā Muḥammad Anīs Nagrāmī, was likewise a
 well-known scholar who regularly undertook preaching and reformative tours
 throughout the towns and villages of Awadh.
 
@@ -117,7 +117,7 @@ within the family of Shaykh Owais was that a son would first study the
 foundational sciences and manners (_ādāb_) at the feet of his father before
 proceeding to other teachers. Thus, we see Shaykh Owais learning from Shaykh
 Anīs, Shaykh Anīs learning from Shaykh Idrīs, and likewise Shaykh Idrīs learning
-from Shaykh Ḥāfiẓ Sayyid ʿAbd al-ʿAlī. May Allāh have Mercy upon them all.
+from Shaykh Ḥāfiẓ Sayyid ʿAbd al-ʿAlī. May Allāh have Mercy on them all.
 
 He later enrolled at Dār al-ʿUlūm Nadwat al-ʿUlamāʾ in 1927, where he studied
 until 1932 under some of the most distinguished scholars of the age. After

@@ -16,13 +16,13 @@ blessings upon him, his family, and his companions as long as the clouds bring
 about rain and as long as the thunder comes after the lightning.
 
 This book in your hands is the work of my great-grandfather, Shaykh Owais
-al-Nagrāmī al-Nadwī \hon{\M_HIM}{\BODY}. It is the second book of the Shaykh to
+al-Nagrāmī al-Nadwī \hon{\M_HIM}{\BODY}. It is the third book of the Shaykh to
 be presented in the English language. The Urdu version was written to teach the
 foundations of Islam to children, young adults, and new Muslims. Many of the
 Shaykh's books were lost in manuscript form, and barely a handful survived in
 print. Despite the negligence in preserving his works, Shaykh's works continued
 to be read, and students from across the world continued to benefit from them.
-This reminds me of the words of Shaykh Muḥammad ʿAlī Ādam al-Ityūbī
+This reminds me of the words of Shaykh Muḥammad ibn ʿAlī ibn Ādam al-Ityūbī
 \hon{\M_HIM}{\BODY}, who said,
 
 ::: {custom-style="Arabic Poetry" dir=rtl}
@@ -52,10 +52,10 @@ This reminds me of the words of Shaykh Muḥammad ʿAlī Ādam al-Ityūbī
 |    While the mention of descendants ends with their demise.
 :::
 
-This book was translated at the direction of my grandmother, i.e., the Shaykh's
-daughter, Sultana Fāṭima \hon{\M_HER}{\BODY}. This was done with the
-intention of increasing the flow of continuous rewards in the Hereafter,
-preserving the work of the Shaykh.
+This book was translated at the direction of my grandmother, i.e. the Shaykh's
+daughter, Sultana Fatima \hon{\M_HER}{\BODY}. This was done with the intention
+of increasing the flow of continuous rewards in the Hereafter and preserving the
+works of the Shaykh.
 
 What can you expect from this book? This book offers a structured and
 comprehensive presentation of the core religious and moral teachings of Islam
@@ -71,10 +71,10 @@ accuracy, depth, and scholarly reliability. Complex ethical concepts are broken
 down into language suitable for children, without compromising the integrity of
 the original sources. Through this approach, the book aims to:
 
-- Build a strong moral foundation rooted in revelation.
-- Develop character alongside knowledge.
-- Instill a sense of accountability before Allāh.
-- Encourage practical application of Islamic teachings in everyday life.
+- build a strong moral foundation rooted in revelation;
+- develop character alongside knowledge;
+- instill a sense of accountability before Allāh; and
+- encourage practical application of Islamic teachings in everyday life.
 
 In essence, this is not merely a collection of lessons but a blueprint for
 shaping faith, character, and conduct, preparing young Muslims to live with
@@ -96,8 +96,8 @@ enriching the reader's understanding and engagement with the text.
 
 Particular attention has also been given to the history of previous editions.
 This work has seen multiple publications in Urdu, including a relatively recent
-edition prepared under the auspices of the Shaykh's daughter, Sultana Fāṭima
-\hon{\M_HER}{\BODY}, and my grandfather, Dr. ʿAbdul ʿAleem Siddīqī
+edition prepared under the auspices of the Shaykh's daughter, Sultana Fatima
+\hon{\M_HER}{\BODY}, and my grandfather, Dr. ʿAbd\ al-ʿAleem Ṣiddīqī
 \hon{\M_HIM}{\BODY}. A close comparison of these editions revealed
 inconsistencies in structure and flow. Consequently, we have adopted the edition
 published by Dār al-Muṣannifīn, Aʿẓamgarh as our base text, as it demonstrated
@@ -118,24 +118,24 @@ Bilāl ʿAbd al-Ḥayy al-Ḥasanī al-Nadwī \hon{\H_HIM}{\BODY} and Shaykh Say
 facilitating its publication under the esteemed Academy of Islamic Research &
 Publications, housed within Dār al-ʿUlūm Nadwat al-ʿUlamāʾ, Lucknow. Since its
 establishment in 1959 under the supervision of Shaykh Sayyid Abū al-Ḥasan ʿAlī
-Ḥasanī al-Nadwī \hon{\M_HIM}{\BODY}, the Academy has served as a beacon of
+al-Ḥasanī al-Nadwī \hon{\M_HIM}{\BODY}, the Academy has served as a beacon of
 knowledge, scholarship, and guidance for Muslims across India and beyond. It is
 truly both an honor and a privilege to have this translation published under an
 institution with such a rich and distinguished scholarly legacy.
 
-I would also like to extend my heartfelt gratitude to ʿAllāmah Shiblī Nuʿmānī
+I would also like to extend my heartfelt gratitude to the ʿAllāmah Shiblī Nuʿmānī
 Library and the entire department for all their help in bringing this
 publication to life. Last, but certainly not least, I thank my parents and my
 wife for their unending encouragement and steadfast presence throughout all my
 projects and endeavors. Their unwavering support has been my pillar of strength.
 
 We ask Allāh to accept this meager effort for His sake alone. We ask Allāh to
-grant us reunion with our Prophet \hon{\P_HIM}{\BODY} at al-Kawthar and to protect us
-from being among those about whom the Prophet \hon{\P_HIM}{\BODY} said, “Allāh may
-support this religion through a wicked man.”
+grant us reunion with our Prophet \hon{\PBUH}{\BODY} at al-Kawthar and to
+protect us from being among those about whom the Prophet \hon{\PBUH}{\BODY}
+said, “Allāh may support this religion through a wicked man.”
 
 ::: {custom-style="Ragged Right"}
 Moḥammad Zāhid Ibn Ṭāriq al-Nagrāmī al-Najdī\
 Selangor Dār al-Iḥsān, Malaysia\
-1st Ramaḍān 1446\SC{h} \| 1 March 2025
+1 Ramaḍān 1446\SC{h} \| 1 March 2025
 :::

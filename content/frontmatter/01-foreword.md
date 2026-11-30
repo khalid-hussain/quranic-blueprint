@@ -10,7 +10,7 @@ In the Name of Allāh, the Most Compassionate, the Most Merciful.
 :::
 
 The book in hand, *The Quranic Blueprint*, is a faithful English translation of
-the renowned work *Taʿlīm al-Quran*, authored several decades ago by the eminent
+the renowned work *Taʿlīm al-Qurʾān*, authored several decades ago by the eminent
 Islamic scholar of his era, the late Professor Shaykh Owais al-Nagrāmī al-Nadwī
 \hon{\M_HIM}{\BODY} of Dār al-ʿUlūm Nadwat al-ʿUlamāʾ, Lucknow. Shaykh Owais
 al-Nadwī \hon{\M_HIM}{\BODY} was a towering intellectual figure whose
@@ -18,7 +18,7 @@ contributions to Quranic studies, Tafsīr, and Islamic thought were widely
 recognized and deeply respected in scholarly circles across the subcontinent and
 beyond.
 
-Upon its original publication, *Taʿlīm al-Quran* was received with
+Upon its original publication, *Taʿlīm al-Qurʾān* was received with
 great appreciation by scholars and lay readers alike. Its enduring
 relevance lies in its authentic sourcing, clarity of thought, and the
 author's ability to present core Islamic beliefs and Quranic guidance
@@ -65,10 +65,10 @@ efforts represent a meaningful service to the Ummah, particularly to
 those who earnestly wish to understand Islam through sound scholarship.
 We pray that Allāh \hon{\SWT}{\BODY} accepts this noble endeavor, places
 _barakah_ in it, and grants success in both this world and the Hereafter
-to all who contributed to its completion in any capacity. Āmīn.
+to all who contributed to its completion in any capacity. _Āmīn_.
 
 ::: {custom-style="Ragged Right"}
 Shaykh Bilāl ʿAbd al-Ḥayy al-Ḥasanī al-Nadwī \hon{\H_HIM}{\BODY}\
 Chancellor, Dār al-ʿUlūm Nadwat al-ʿUlamāʾ, Lucknow\
-19th Shaʿbān 1447\SC{h} \| 7th February 2026
+19 Shaʿbān 1447\SC{h} \| 7 February 2026
 :::
