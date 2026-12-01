@@ -94,17 +94,15 @@ Idrīs enrolled his sons, Anīs and Nafīs Nagrāmī, at the institution. Shaykh
 Idrīs passed away on the 10th of Ramaḍān in the year 1330\SC{h} (23 August
 1912\SC{ce}).
 
-The late Mawlānā's father, Mawlānā Muḥammad Anīs Nagrāmī, was likewise a
-well-known scholar who regularly undertook preaching and reformative tours
-throughout the towns and villages of Awadh.
-
-Shaykh Owais's father, Shaykh Muḥammad Anīs Nagrāmī, alongside figures such as
-Shaykh Muḥammad Nafīs Nagrāmī, Shaykh Muḥammad Idrīs Nagrāmī, Shaykh ʿAbd
-al-Raḥmān Nagrāmī, and Shaykh Ḥusayn Aḥmad Madanī, actively participated in
-India's freedom struggle while simultaneously leading sustained efforts against
-shirk, heretical beliefs, and corrupt social practices throughout Awadh. They
-visited many remote areas in harsh conditions on foot and using bullock carts.
-This kind of outreach is not something many of us can even imagine doing today.
+The author's father, Mawlānā Muḥammad Anīs Nagrāmī, was likewise a well-known
+scholar who regularly undertook preaching and reformative tours throughout the
+towns and villages of Awadh. He, alongside figures such as Shaykh Muḥammad Nafīs
+Nagrāmī, Shaykh Muḥammad Idrīs Nagrāmī, Shaykh ʿAbd al-Raḥmān Nagrāmī, and
+Shaykh Ḥusayn Aḥmad Madanī, actively participated in India's freedom struggle
+while simultaneously leading sustained efforts against shirk, heretical beliefs,
+and corrupt social practices throughout Awadh. They visited many remote areas in
+harsh conditions on foot and using bullock carts. This kind of outreach is not
+something many of us can even imagine doing today.
 
 In this way, the late Mawlānā inherited both the outward and inward sciences,
 and the proclamations of "Qāla Allāh wa Qāla al-Rasūl" reached his ears even
@@ -112,8 +110,8 @@ before he came of age. As he advanced in life, he greatly enriched this
 priceless inheritance and spread the name and work of his forefathers far and
 wide.
 
-Shaykh Owais began his early education in Nagrām. A praiseworthy trait observed
-within the family of Shaykh Owais was that a son would first study the
+Shaykh Owais began his early education in Nagrām. A praiseworthy tradition
+observed within the family of Shaykh Owais was that a son would first study the
 foundational sciences and manners (_ādāb_) at the feet of his father before
 proceeding to other teachers. Thus, we see Shaykh Owais learning from Shaykh
 Anīs, Shaykh Anīs learning from Shaykh Idrīs, and likewise Shaykh Idrīs learning
@@ -224,7 +222,7 @@ al-Muṣannifīn, he authored numerous articles on Quranic studies, including:
 - The Orientalist Nöldeke and the Quran
 - Some Observations on Tafsīr al-Rāzī
 
-Sheikh Owais, as a teacher, had an effect on the lives of his students not only
+Shaykh Owais, as a teacher, had an effect on the lives of his students not only
 by virtue of his knowledge but also because of his immaculate manners and
 immense care towards nurturing them. Many of his students recall how his classes
 used to be an arena of enlightenment and learning that everyone looked forward

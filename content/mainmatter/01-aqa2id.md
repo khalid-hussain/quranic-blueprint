@@ -634,9 +634,36 @@ love or as keepsakes, but later, ignorant people begin to worship them.
 Between Prophet Ādam \hon{\S_HIM}{\BODY} and Prophet Nūḥ \hon{\S_HIM}{\BODY},
 there were ten generations, and all of them remained upon the teachings of
 Islam. _Shirk_ first emerged among the people of Prophet Nūḥ \hon{\S_HIM}{\BODY}
-when they exaggerated the status of five righteous men from among them. To
-understand how this began, let us look at the case of the first idol that came
-to be worshipped, named Wadd.
+when they exaggerated the status of five righteous men from among them: Wadd,
+Suwāʿ, Yaghūth, Yaʿūq, and Nasr. Allāh mentions all five by name:
+
+\AYAH_AR_START
+وَقَالُواْ لَا تَذَرُنَّ ءَالِهَتَكُمۡ وَلَا تَذَرُنَّ وَدّٗا وَلَا سُوَاعٗا وَلَا يَغُوثَ وَيَعُوقَ وَنَسۡرٗا ٢٣
+\AYAH_AR_END
+
+\AYAH_START
+And they said, “Never leave your gods and never leave Wadd or Suwāʿ or Yaghūth
+and Yaʿūq and Nasr.” (Sūrat Nūḥ, Q71:23)
+\AYAH_END
+
+
+To understand how this began, let us look at the case of the first idol that
+came to be worshipped, named Wadd.
+
+ʿAbdullāh ibn ʿAbbās \hon{\P_HIM}{\BODY} said,
+
+> The idols that had once been worshipped by the people of Noah eventually came
+> to be worshipped among the Arabs. Wadd belonged to the Kalb tribe at Dawmat
+> al-Jandal; Suwāʿ belonged to Hudhayl; Yaghūth belonged to Murād, and later to
+> Banū Ghuṭayf in al-Jawf near Sabaʾ; Yaʿūq belonged to Hamdān; and Nasr
+> belonged to Himyar, specifically the family of Dhū al-Kalāʿ.
+
+> These were the names of righteous men from the people of Noah. When they died,
+> Shayṭān inspired their people to erect monuments at the places where they used
+> to sit and to name them after them. They did so, but these monuments were not
+> worshipped during their lifetime. It was only after they had passed away and
+> religious knowledge had faded that people began to worship them.[-@@bukhari,
+> vol. 4, p. 310, #4920]
 
 Imam Ibn Kathīr \hon{\M_HIM}{\BODY} relates that Wadd was a righteous man in
 Babylon who was deeply loved by his people. When he died, the people gathered
@@ -1098,9 +1125,10 @@ Abū Hurayrah \hon{\P_HIM}{\BODY} said,
 > #5242]
 
 Without the Command of Allāh, even a single leaf of a tree cannot move. What
-power does a human being have that he can accomplish anything without Allāh's
-Help? That is why the Quran teaches that when you intend to do something, do not
-simply say, "I will do this," but rather say, "If Allāh Wills, I will do it."
+power does a human being have that makes him think he can accomplish anything
+without Allāh's Help? That is why the Quran teaches that when you intend to do
+something, do not simply say, "I will do this," but rather say, "If Allāh Wills,
+I will do it."
 
 
 ## Remembering the Blessings of Allāh

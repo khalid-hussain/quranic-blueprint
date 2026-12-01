@@ -190,7 +190,7 @@ Further guidelines:
   garments.[-@@bukhari, vol. 5, pp. 172--3, #5787; -@@abudawud, vol. 6, pp.
   316--7, #4071]
 
-- Clothes should not be so thin that the body is visible. The Prophet
+- Clothes should not be so thin that the skin is visible. The Prophet
   \hon{\PBUH}{\BODY} warned of women who are clothed yet naked.[-@@muslim, vol.
   5, pp. 496--7, #2184]
 

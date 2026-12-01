@@ -667,12 +667,19 @@ And do not spy. (Sūrat al-Ḥujurāt, Q49:12)
 Investigating and prying into people's private matters is a serious moral fault
 and must be avoided.
 
-The Messenger of Allāh \hon{\PBUH}{\BODY} said, "O you who have believed with
-your tongues while faith has not yet entered your hearts! Do not harm the
-Muslims, nor shame them, nor seek out their faults. For whoever seeks out the
-faults of his Muslim brother, Allāh will seek out his faults; and whoever Allāh
-seeks out his faults, He will disgrace him, even if he is inside his
-home."[-@@abudawud, vol. 7, p. 355, #4799]
+The Messenger of Allāh \hon{\PBUH}{\BODY} said, “O you who have professed faith
+with your tongues, but whose hearts have not been touched by faith! Do not speak
+ill of other Muslims behind their backs, nor seek out their faults. Whoever
+seeks out the faults of others, Allāh will expose his own faults; and whoever
+has his faults exposed by Allāh will be disgraced, even in the privacy of his
+own home.”[-@@abudawud, vol. 7, p. 355, #4799]
+
+<!-- OLD TRANSLATION
+"O you who have believed with your tongues while faith has not yet entered your
+hearts! Do not harm the Muslims, nor shame them, nor seek out their faults. For
+whoever seeks out the faults of his Muslim brother, Allāh will seek out his
+faults; and whoever Allāh seeks out his faults, He will disgrace him, even if he
+is inside his home." -->
 
 The Prophet \hon{\PBUH}{\BODY} also said, "...and whoever listens to the
 conversation of a people while they dislike that or flee from him, molten lead
@@ -703,8 +710,8 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-O believers! Avoid much suspicion; indeed some suspicion is sin. (Sūrat
-al-Ḥujurāt, Q49:12)
+O believers! Avoid many suspicions, [for] indeed, some suspicions are sinful.
+(Sūrat al-Ḥujurāt, Q49:12)
 \AYAH_END
 
 
@@ -766,9 +773,9 @@ From this _āyah_, it is understood that it is not befitting for a Muslim to giv
 his life for the outward adornments of this world and, in pursuit of them, ruin
 his religion and faith. Whatever Allāh has given should be accepted with
 patience and contentment. Desiring excess is futile. This state is called
-self-sufficiency (_qanāʿah_).
+self-contentment (_qanāʿah_).
 
-True self-sufficiency means being independent of all except Allāh, not extending
+True self-contentment means being independent of all except Allāh, not extending
 one's hand before others, and being satisfied with whatever little one has
 received.
 
@@ -1988,8 +1995,8 @@ in order to devour a portion of others' property, knowing that it is a sin.
 
 
 This _āyah_ prohibits bribery. Bribery means giving something to an official in
-order to incline him in one's favor, whether the objective is rightful or
-wrongful.
+order to influence his decision in one's favor, regardless of whether the
+intended outcome is lawful or unlawful.
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} said, "Allāh has cursed the one who
 gives a bribe and the one who takes a bribe."[-@@abudawud, vol. 5, p. 577,

@@ -10,8 +10,8 @@ In the Name of Allāh, the Most Compassionate, the Most Merciful.
 :::
 
 The book in hand, *The Quranic Blueprint*, is a faithful English translation of
-the renowned work *Taʿlīm al-Qurʾān*, authored several decades ago by the eminent
-Islamic scholar of his era, the late Professor Shaykh Owais al-Nagrāmī al-Nadwī
+the renowned work *Taʿlīm al-Qurʾān*, authored several decades ago by the
+eminent Islamic scholar of his era, the late Shaykh Owais al-Nagrāmī al-Nadwī
 \hon{\M_HIM}{\BODY} of Dār al-ʿUlūm Nadwat al-ʿUlamāʾ, Lucknow. Shaykh Owais
 al-Nadwī \hon{\M_HIM}{\BODY} was a towering intellectual figure whose
 contributions to Quranic studies, Tafsīr, and Islamic thought were widely

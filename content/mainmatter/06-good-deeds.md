@@ -41,9 +41,9 @@ even fear enemies.
 Once, the Companion Qudāmah ibn Maẓʿūn \hon{\P_HIM}{\BODY} committed the offense
 of consuming alcohol. When ʿUmar \hon{\P_HIM}{\BODY} intended to carry out the
 legal punishment, Qudāmah's wife testified truthfully against
-him.[-@@isti3ab_darma3rifah, “Qudāmah ibn Maẓʿūn,” p. 610] She did not favor her
-husband over the truth. She did not give preference to her husband over the
-truth, but upheld honesty even when it was difficult.
+him.[-@@isti3ab_darma3rifah, “Qudāmah ibn Maẓʿūn,” p. 610] She did not give
+preference to her husband over the truth, but upheld honesty even when it was
+difficult.
 
 Abandoning truth for a small worldly benefit and earning the displeasure of
 Allāh is not the conduct of people of intellect. Truthfulness is:
@@ -882,9 +882,8 @@ Allāh Says,
 And their affairs are conducted by mutual consultation. (Sūrat al-Shūrá, Q42:38)
 \AYAH_END
 
-
-The meaning of a _ḥadīth_ of the Prophet \hon{\PBUH}{\BODY} is that the one who
-is consulted should give sincere and correct advice.
+The Prophet \hon{\PBUH}{\BODY} said, “...when one of you is asked by his brother
+for advice, let him give him sincere advice.”[-@@ahmad, vol. 24, p. 193, #15455]
 
 He \hon{\PBUH}{\BODY} said that after faith, the greatest wisdom is to deal with
 people lovingly.[-@@mu3jam_awsat, vol. 6, p. 156, #6070] A self-opinionated

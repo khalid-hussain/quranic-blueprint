@@ -16,7 +16,7 @@ blessings upon him, his family, and his companions as long as the clouds bring
 about rain and as long as the thunder comes after the lightning.
 
 This book in your hands is the work of my great-grandfather, Shaykh Owais
-al-Nagrāmī al-Nadwī \hon{\M_HIM}{\BODY}. It is the third book of the Shaykh to
+al-Nagrāmī al-Nadwī \hon{\M_HIM}{\BODY}. It is the second book of the Shaykh to
 be presented in the English language. The Urdu version was written to teach the
 foundations of Islam to children, young adults, and new Muslims. Many of the
 Shaykh's books were lost in manuscript form, and barely a handful survived in

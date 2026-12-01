@@ -222,7 +222,7 @@ realities:
 7.  Fulfill religious obligations consistently throughout life with
     steadfastness.
 
-The Messenger of Allāh \hon{\PBUH}{\BODY} said, "...no one has been given a gift
+The Messenger of Allāh \hon{\PBUH}{\BODY} said, "...No one is given a gift
 better and more expansive than patience."[-@@bukhari, vol. 2, p. 37, #1469]
 
 The Prophet \hon{\PBUH}{\BODY} said, "Allāh the Exalted says, 'If I test My

@@ -250,11 +250,13 @@ does.”[-@@abudawud, vol. 6, pp. 488--90, #4293]
 Allāh Says,
 
 \AYAH_AR_START
-وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا
+وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنٗا وَبِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱلۡجَارِ ذِي ٱلۡقُرۡبَىٰ وَٱلۡجَارِ ٱلۡجُنُبِ وَٱلصَّاحِبِ بِٱلۡجَنۢبِ وَٱبۡنِ ٱلسَّبِيلِ وَمَا مَلَكَتۡ أَيۡمَٰنُكُمۡۗ
 \AYAH_AR_END
 
 \AYAH_START
-And show kindness to parents. (Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to parents]{.smallcaps}, relatives, orphans, the poor, near and
+distant neighbors, close friends, \[needy\] travelers, and those \[bondspeople\]
+in your possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -460,9 +462,9 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-...And be kind to parents, relatives, orphans, the poor, near and distant
-neighbors, close friends, [needy] travelers, and those [bondspeople] in your
-possession...(Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to]{.smallcaps} parents, [relatives]{.smallcaps}, orphans, the
+poor, near and distant neighbors, close friends, \[needy\] travelers, and those
+\[bondspeople\] in your possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -494,9 +496,9 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-...And be kind to parents, relatives, orphans, the poor, near and distant
-neighbors, close friends, [needy] travelers, and those [bondspeople] in your
-possession...(Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to]{.smallcaps} parents, relatives, [orphans]{.smallcaps}, the
+poor, near and distant neighbors, close friends, \[needy\] travelers, and those
+\[bondspeople\] in your possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -552,9 +554,10 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-...And be kind to parents, relatives, orphans, the poor, near and distant
-neighbors, close friends, [needy] travelers, and those [bondspeople] in your
-possession...(Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to]{.smallcaps} parents, relatives, orphans, [the
+poor]{.smallcaps}, near and distant neighbors, close friends, \[needy\]
+travelers, and those \[bondspeople\] in your possession...(Sūrat al-Nisāʾ,
+Q4:36)
 \AYAH_END
 
 
@@ -615,9 +618,9 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-...And be kind to parents, relatives, orphans, the poor, near and distant
-neighbors, close friends, [needy] travelers, and those [bondspeople] in your
-possession...(Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to]{.smallcaps} parents, relatives, orphans, the poor, [near and
+distant neighbors]{.smallcaps}, close friends, \[needy\] travelers, and those
+\[bondspeople\] in your possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -662,9 +665,9 @@ Allāh Says,
 \AYAH_AR_END
 
 \AYAH_START
-...And be kind to parents, relatives, orphans, the poor, near and distant
-neighbors, close friends, [needy] travelers, and those [bondspeople] in your
-possession...(Sūrat al-Nisāʾ, Q4:36)
+...[And be kind to]{.smallcaps} parents, relatives, orphans, the poor, near and
+distant neighbors, close friends, [\[needy\] travelers]{.smallcaps}, and those
+\[bondspeople\] in your possession...(Sūrat al-Nisāʾ, Q4:36)
 \AYAH_END
 
 
@@ -725,13 +728,13 @@ first to open the gate of Paradise, and I will see a woman rushing ahead of me."
 When asked who she was, he said, "She is a widow who endured patiently while
 caring for her orphaned children."[@@makarimkharaiti, pp. 396--7, #810]
 
-Proper conduct toward widows includes arranging suitable marriages for them
-after their waiting period (_ʿiddah_).
+<!-- Proper conduct toward widows includes arranging suitable marriages for them
+after their waiting period (_ʿiddah_). -->
 
-A key duty toward widows is to arrange their remarriage after their waiting
-period with a suitable man. The Prophet \hon{\PBUH}{\BODY} married Khadījah
-\hon{\P_HER}{\BODY} when he was twenty-five, and she was a forty-year-old widow.
-Later, he married several widows.
+Proper conduct toward widows includes arranging suitable marriages for them
+after their waiting period (_ʿiddah_). The Prophet \hon{\PBUH}{\BODY} married
+Khadījah \hon{\P_HER}{\BODY} when he was twenty-five, and she was a
+forty-year-old widow. Later, he married several widows.
 
 
 ## Conduct with Daughters
@@ -787,8 +790,9 @@ saying, "Take care of your cousin." When they reached Madīnah, Jaʿfar, Zayd ib
 daughter, and her maternal aunt is my wife"---referring to Asmāʾ bint ʿUmays.
 Zayd said, "She is my brother's daughter." ʿAlī said, "I am the one who took
 her, and she is my uncle's daughter." The Prophet \hon{\PBUH}{\BODY} ruled, “The
-girl shall remain with her maternal aunt, for a maternal aunt is like a mother.”[-@@ahmad,
-vol. 2, pp. 160--1, #770]
+girl shall remain with her maternal aunt, for a maternal aunt is like a
+mother.”[-@@ahmad, vol. 2, pp. 160--1, #770; -@@bukhari, vol. 3, pp. 631--2,
+#4251]
 
 <!-- The Companions competed with one another in caring for daughters. When the
 Prophet \hon{\PBUH}{\BODY} intended to leave Makkah, Ḥamzah's orphaned daughter
@@ -874,7 +878,7 @@ Indeed, the believers are brothers. (Sūrat al-Ḥujurāt, Q49:10)
 
 Every Muslim is bound to another Muslim by a great bond---the bond of faith. No
 matter how severe an enemy a person may have been, once he believes in Allāh and
-His Messenger, he becomes a religious brother.
+His Messenger, he becomes a brother in faith.
 
 Allāh Says,
 
