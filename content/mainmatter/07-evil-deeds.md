@@ -1776,7 +1776,7 @@ excessively attached to it. Allāh Says,
 
 \AYAH_START
 The one who amasses wealth and counts it, thinking that his wealth will make him
-live forever---never! He will surely be thrown into the Crusher (i.e., Hellfire,
+live forever---never! He will surely be thrown into the Crusher (i.e. Hellfire,
 which crushes and destroys all that enters it). (Sūrat al-Humazah, Q104:2--4)
 \AYAH_END
 

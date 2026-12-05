@@ -226,8 +226,8 @@ him offer advice."[-@@ahmad, vol. 24, p. 193, #15455]
 responsibility, he should withdraw from it. The Prophet \hon{\PBUH}{\BODY} said
 to Abū Dharr al-Ghifārī, "O Abū Dharr, you are weak, and it (leadership) is a
 trust. On the Day of Resurrection, it will be a cause of humiliation and regret,
-except for one who takes it with its right and fulfills what is due upon him."
-[-@@muslim, vol. 5, p. 145, #1873]
+except for one who takes it with its right and fulfills what is due upon
+him."[-@@muslim, vol. 5, p. 145, #1873]
 
 Such people are called trustworthy. The Messenger of Allāh \hon{\PBUH}{\BODY}
 was extremely trustworthy. People generally referred to him as “al-Amīn,” and
@@ -627,8 +627,8 @@ her children to bed. Then she got up as though she were tending to the lamp and
 extinguished it. The two of them then pretended to eat so that their guest would
 think they were eating with him, while they themselves went to bed hungry. The
 next morning, the man went to the Messenger of Allāh \hon{\PBUH}{\BODY} who
-said, "Allāh laughed---or marveled---at what you two did last night."
-[-@@bukhari, vol. 3, pp. 429--30, #3798]
+said, "Allāh laughed---or marveled---at what you two did last
+night."[-@@bukhari, vol. 3, pp. 429--30, #3798]
 
 <!-- OLD TRANSLATION
 Once, a hungry man came to the Messenger of Allāh \hon{\PBUH}{\BODY}. At that

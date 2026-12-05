@@ -1485,8 +1485,7 @@ it?" The man replied, "Yes, it was permissible."
 Imam al-Adramī then said, "They were aware of it according to you, yet they did
 not preach it. So how is it that you now propagate it?" The innovator was unable
 to answer. The ruler, who was witnessing the debate, then said, "If what was
-sufficient for the Messenger of Allāh \hon{\PBUH}{\BODY} and the Khulafāʾ
-al-Rāshidūn \hon{\P_THM}{\BODY} is not sufficient for someone, then may Allāh
+sufficient for the Messenger of Allāh \hon{\PBUH}{\BODY} and the Khulafāʾ Rāshidūn \hon{\P_THM}{\BODY} is not sufficient for someone, then may Allāh
 never suffice the one who is not content with what sufficed
 them."[-@@lum3ah_uthaymin, pp. 27--8]
 

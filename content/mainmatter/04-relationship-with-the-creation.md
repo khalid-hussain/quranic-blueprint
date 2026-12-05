@@ -959,9 +959,9 @@ for my own camels---is there any reward for me if I water them?" He replied,
 living creature)."[-@@majah14, vol. 3, p. 443, #3711]
 
 Once during a journey, the Prophet \hon{\PBUH}{\BODY} saw that someone had lit a
-fire near an ant nest. He asked who had done it. He \hon{\PBUH}{\BODY} then
-said, "It is not befitting that anyone should punish with fire except the Lord
-of the Fire."[-@@abudawud, vol. 7, pp. 584--5, #5179]
+fire near an ant nest. He asked who had done it. He then said, "It is not
+befitting that anyone should punish with fire except the Lord of the
+Fire."[-@@abudawud, vol. 7, pp. 584--5, #5179]
 
 The Prophet \hon{\PBUH}{\BODY} said regarding a woman, "She was punished because
 she imprisoned a cat---neither feeding it nor allowing it to eat from the earth,
