@@ -765,7 +765,7 @@ One day, he led her to a well and threw her into it while she cried out,
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} wept so intensely upon hearing this
 that his beard became wet with tears. He then said, "Go. Islam has erased what
-came before it."[^girl_well]
+came before it." [^girl_well]
 
 [^girl_well]: We could not find a reference for this narration. The Companion in
     the narration is reportedly ʿAbdullāh ibn Mughaffal. The al-Durar al-Sanīyah
@@ -910,8 +910,7 @@ the other. The better of the two is the one who initiates the greeting of peace
 
 He \hon{\PBUH}{\BODY} said, "Every Muslim has five rights over another Muslim:
 responding to the greeting, visiting the sick, accepting invitations, saying,
-'may Allāh have mercy on you,' when he sneezes, and accompanying the funeral."
-[-@@bukhari, vol. 1, p. 625, #1240]
+'may Allāh have mercy on you,' when he sneezes, and accompanying the funeral."[-@@bukhari, vol. 1, p. 625, #1240]
 
 He \hon{\PBUH}{\BODY} warned, "Whoever swears falsely to seize the right of a
 Muslim, Allāh will make Hellfire obligatory for him and Paradise

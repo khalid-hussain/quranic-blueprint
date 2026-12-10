@@ -851,7 +851,7 @@ vol. 5, pp. 290--1, #6114]
 
 A man said to the Prophet \hon{\PBUH}{\BODY}, "Advise me." He \hon{\PBUH}{\BODY}
 said, "Do not become angry." The man repeated his request several times, and he
-\hon{\PBUH}{\BODY} said each time, "Do not become angry." [-@@bukhari, vol. 5,
+\hon{\PBUH}{\BODY} said each time, "Do not become angry."[-@@bukhari, vol. 5,
 p. 291, #6116]
 
 The Messenger of Allāh \hon{\PBUH}{\BODY} taught three remedies for anger: He
@@ -1551,7 +1551,7 @@ and wisdom." [Iʿlām al-Muwaqqiʿīn] -->
 
 Imam Ibn al-Qayyim \hon{\M_HIM}{\BODY} said, “The Sharīʿah is founded upon
 wisdom and the welfare of people in this life and the Hereafter. It is entirely
-justice, entirely mercy, entirely beneficial, and entirely wisdom.” [-@@i3lam,
+justice, entirely mercy, entirely beneficial, and entirely wisdom.”[-@@i3lam,
 vol. 3, p. 429]
 
 <!-- ZAHID REF: I'm not sure this even fits here -->
